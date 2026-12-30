@@ -1,0 +1,87 @@
+.fb-page{max-width:1240px;padding-bottom:44px}
+.fb-head,.fb-heading,.fb-results,.fb-foot,.fb-rec-title{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 22px}
+.fb-head{margin:33px 0 27px}
+.fb-head h1{font-size:clamp(32px,3.5vw,45px)}
+.fb-head .lead{margin-top:10px;font-size:18px}
+.fb-sheet,.fb-output,.fb-card{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(312px,1fr);column-gap:clamp(31px,5.4vw,89px);row-gap:22px}
+.fb-sheet{border-top:1.5px solid var(--ink);padding-top:24px}
+.fb-fields,.fb-sort{display:grid;align-items:end;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fb-sheet label,.fb-sort label,.fb-card label{display:block;font-size:16px;font-weight:600}
+.fb-page :is(input,select,textarea){display:block;font-weight:400;margin-top:7px}
+.fb-page .fb-tabs input{margin:0;flex-shrink:0}
+.fb-inputs>label,.fb-tabs{margin-top:21px}
+.fb-inputs label small{color:var(--muted);font-size:14px;font-weight:400;margin-left:6px}
+.fb-page textarea{min-height:88px}
+.fb-tabs{display:flex;flex-wrap:wrap;gap:8px 26px;padding:0;border:0}
+.fb-tabs legend{font-weight:600;font-size:16px;padding-bottom:7px}
+.fb-tabs label{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:500;min-height:38px;cursor:pointer}
+.fb-tabs label:has(:checked){color:var(--accent);font-weight:700}
+.fb-guide{border-left:1px solid var(--line);padding-left:clamp(31px,3.3vw,53px)}
+.fb-loc{margin:13px 0 8px}
+.fb-printbook,.fb-tip{font-size:14px;color:var(--muted);line-height:1.8}
+.fb-guide h2,.fb-output h2,.fb-heading h2{font:650 26px/1.45 var(--title);margin-bottom:12px}
+.fb-guide h2{margin-top:35px}
+#fb-example{background:var(--wash);padding:22px 24px}
+#fb-example strong{color:var(--accent)}
+#fb-example p{margin-top:10px;line-height:1.8}
+#fb-example .subtle{font-size:15px}
+.fb-lines{margin:24px 0}
+.fb-lines>p{font-weight:700}
+.fb-lines .inline-actions{margin-top:7px;gap:5px 18px}
+.fb-lines .textlink{min-height:34px}
+.fb-output{grid-column:1/-1;border-top:1px solid var(--line);padding:26px 0 28px;align-items:center;grid-template-columns:minmax(290px,1fr) minmax(340px,1.15fr);margin-top:8px}
+.fb-output p,.fb-review>p{font-size:15px;color:var(--muted);line-height:1.7}
+#fb-form-state:not(:empty),#fb-merge:not(:empty){color:#7d410e;background:#f8eee0;padding:10px 14px;margin-top:13px}
+.fb-review{margin-top:22px;border-top:1.5px solid var(--ink);padding:27px 0 0}
+.fb-heading{margin-bottom:9px}.fb-heading h2{margin:0}
+.fb-sort{grid-template-columns:repeat(3,minmax(0,1fr)) auto;margin:22px 0 20px}
+.fb-results{margin:10px 0}.fb-stats{font-size:15px;font-weight:600}
+.fb-rec-title{justify-content:flex-start;font-size:17px}
+.fb-rec-title span{font-size:14px;color:var(--accent);font-weight:700}
+.fb-card{padding:25px 0;border-top:1px solid var(--line)}
+.fb-ref{color:var(--muted);margin-top:5px}
+.fb-card dl,.fb-card dd{margin:0}
+.fb-card dt{font-weight:600;color:var(--muted);font-size:15px;margin-top:12px}
+.fb-card dd{white-space:pre-wrap;line-height:1.7}
+.fb-card label+label{margin-top:13px}
+.fb-log-entry{padding:17px 19px;background:#e9efed}
+.fb-foot{margin-top:28px;justify-content:flex-start;gap:8px 24px;border-top:1px solid var(--line);padding-top:16px}
+.fb-foot a{min-height:38px}
+#fb-guard{width:min(92vw,460px);padding:24px}
+#fb-guard p{margin:12px 0 17px}
+@media(max-width:900px){
+ .fb-sheet,.fb-card,.fb-output{grid-template-columns:minmax(0,1fr)}
+ .fb-aside{grid-row:2}
+ .fb-output{grid-row:3}
+ .fb-guide{padding:0;border:none}
+ .fb-guide h2{font-size:22px;margin:18px 0 9px}
+ .fb-guide .fb-lines{margin:17px 0 11px}
+ .fb-sheet{gap:20px}
+ .fb-fields{gap:12px}
+ .fb-sort{grid-template-columns:1fr 1fr}
+ .fb-head .lead{font-size:17px}
+ .fb-head{margin:20px 0 24px}
+ .fb-review{margin-top:8px}
+}
+@media(max-width:585px){
+ .fb-page label,.fb-tabs legend{font-size:15px}
+ .fb-fields{grid-template-columns:minmax(0,1fr)}
+ .fb-sort{grid-template-columns:minmax(0,1fr)}
+ .fb-tabs{gap:4px 15px}
+ .fb-inputs>label,.fb-tabs{margin-top:16px}
+ .fb-inputs label small{white-space:nowrap}
+ .fb-sheet{padding-top:18px}
+ .fb-output{padding:18px 0;gap:12px}
+ .fb-output .btn,.fb-heading .btn{padding-inline:11px;font-size:15px}
+ .fb-head .lead{font-size:16px}
+ #fb-example{padding:14px 17px}
+ .fb-review h2,.fb-output h2{font-size:23px}
+ .fb-head h1{font-size:30px}
+}
+@media print{
+ .fb-aside,.fb-output,.fb-foot,.fb-sort,.fb-review .btn,.fb-head .textlink{display:none}
+ .fb-sheet,.fb-card{display:block}
+ .fb-page textarea{min-height:75px}
+ .fb-card{break-inside:avoid}
+}
+

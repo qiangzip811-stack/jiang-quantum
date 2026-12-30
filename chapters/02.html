@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN" data-ch="2" data-kind="chapter" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="用电容器和电流计，怎么会得到一个接近光速的数？跟着麦克斯韦比较两种实验，再用微波驻波做一次独立检验。">
+<title>第 2 章 · 电动力学 · 江老师量子力学</title>
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/cards.css">
+<link rel="stylesheet" href="../assets/css/entry.css">
+<link rel="stylesheet" href="../assets/css/connections.css">
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/runtime.js"></script>
+<script defer src="../assets/js/opening-art.js"></script>
+<script defer src="../assets/js/opening.js"></script>
+<script defer src="../assets/js/connections.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">跳到正文</a><header class="site-head" id="top"><div class="limit navline">
+ <a class="brand" href="../index.html" aria-label="江老师量子力学，回到章节首页"><svg class="sigil" aria-hidden="true" width="42" height="28.14" viewBox="0 0 60 40" fill="none" stroke-width="2.8" stroke-linecap="round"><path d="M2 20C13 20 12 3 20 3s10 34 20 34 9-17 18-17" stroke="currentColor"/><path d="M2 20c11 0 10 13 18 13S30 7 40 7s9 13 18 13" stroke="#138489"/><circle cx="30" cy="20" r="3.4" fill="currentColor"/></svg><span>江老师量子力学</span></a>
+ <nav class="main-nav" aria-label="全站导航"><a href="../index.html" aria-current="page">章节</a><a href="../labs.html" >虚拟实验</a><a href="../videos.html" >课堂短片</a><a href="../history.html" >历史长卷</a><a href="../engineering.html" >工程索引</a><a href="../teacher.html" >备课</a></nav>
+ <div class="nav-tools">
+ <button type="button" class="find-open" aria-label="搜索节号、题号或关键词" aria-haspopup="dialog" data-act="search"><svg aria-hidden="true" class="ico i-search" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><span>搜题号或关键词</span><kbd>/</kbd></button>
+ <button type="button" class="nav-browse" data-act="contents" aria-label="打开全书目录" aria-haspopup="dialog"><svg aria-hidden="true" class="ico i-list" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5h13M8 12h13M8 19h13M3 5h.7M3 12h.7M3 19h.7"/></svg><span>目录</span></button>
+ </div></div></header>
+<main id="content" tabindex="-1" class="main ">
+<div class="limit">
+ <div class="chapter-line"><a class="return" href="../index.html"><svg aria-hidden="true" class="ico i-back" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12h-16m6.4-6.5L4 12l6.9 6.5"/></svg> 七章首页</a>
+ <nav aria-label="切换章节"><a href="../chapters/01.html" title="牛顿力学" aria-label="第 1 章 牛顿力学" >01</a><a href="../chapters/02.html" title="电动力学" aria-label="第 2 章 电动力学" aria-current="page">02</a><a href="../chapters/03.html" title="统计力学" aria-label="第 3 章 统计力学" >03</a><a href="../chapters/04.html" title="思想萌芽阶段" aria-label="第 4 章 思想萌芽阶段" >04</a><a href="../chapters/05.html" title="理论发展阶段" aria-label="第 5 章 理论发展阶段" >05</a><a href="../chapters/06.html" title="理论应用阶段" aria-label="第 6 章 理论应用阶段" >06</a><a href="../chapters/07.html" title="技术应用阶段" aria-label="第 7 章 技术应用阶段" >07</a></nav></div>
+ <div class="chapter-intro">
+ <div class="chapter-text"><div class="big-num"><b>02</b><span>电场与光速</span></div>
+ <h1>电动力学</h1><p class="lead">用电容器和电流计，怎么会得到一个接近光速的数？跟着麦克斯韦比较两种实验，再用微波驻波做一次独立检验。</p>
+ <div class="chapter-pick"><a href="../sections/2.1.html"><span>2.1</span>电磁波理论<svg aria-hidden="true" class="ico i-next" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a></div>
+ </div>
+ <figure class="opener" aria-label="章首互动">
+ <div class="opener-field" data-opening="2">
+ <img class="opening-art" alt="真空中的电磁波" src="../assets/art/c2.webp" decoding="async" >
+ <canvas width="960" height="432" aria-label="波动得更快，带走的能量一定更多吗？" id="opening" hidden></canvas>
+ <div id="opening-badge" aria-hidden="true"></div></div>
+ <figcaption class="opening-caption"><div><b>波动得更快，带走的能量一定更多吗？</b><div class="opener-buttons" id="opening-control"></div></div>
+ <output id="opening-result" aria-live="polite"></output></figcaption>
+ <div class="opener-follow"><p class="subtle" id="opening-note"></p><a class="textlink" href="../labs.html" id="opener-lab">接着做实验 <svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div>
+ </figure></div>
+ <section aria-labelledby="routes" class="block c-routes">
+ <div class="titleline"><h2 id="routes">本章内容</h2><div class="resource-summary"><span>4 题</span><span>5 个实验</span><span>3 条短片</span></div><div class="title-actions"><button type="button" id="open-map" aria-haspopup="dialog" aria-controls="mp"><svg aria-hidden="true" class="ico i-layers" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 10 5-10 5L2 8zm-10 9 10 5 10-5M2 16l10 5 10-5"/></svg> 本章关系图</button><a class="textlink" href="../teacher.html#ch-2">本章备课<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div></div>
+ <div class="section-list"><article class="chapter-section" id="s2.1">
+    <a class="sec-label" href="../sections/2.1.html"><span class="idtag ">2.1</span><h3>电磁波理论</h3><svg aria-hidden="true" class="ico i-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+    <div class="section-dek"><p>从充电电容器到电磁波</p><div class="resource-summary"><span>4 题</span><span>5 个实验</span><span>3 条短片</span></div></div>
+    <div class="sec-fast">
+    <a href="../labs/W2.html"><svg aria-hidden="true" class="ico i-lab" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg><span>驻波测速</span></a>
+    <a href="../videos/v04.html"><svg aria-hidden="true" class="ico i-movie" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg><span>波节没移动，怎么测出波速</span><small>00:40</small></a>
+    </div>
+    <details class="sec-topics"><summary>4 道题 <svg aria-hidden="true" class="ico i-down" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary><ul class="topic-list"><li class="topic-row">
+ <a href="../topics/2.1.1.html" class="topic-left"><span class="idtag ">2.1.1</span><span><b>两次测速能彼此作证吗</b>
+ <small>教材　麦克斯韦小传　·　史料辨析</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/W3.html" class="mini-act" title="进入实验 · 麦克斯韦的两把测速尺"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>历史测速</a>
+ 
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/2.1.2.html" class="topic-left"><span class="idtag ">2.1.2</span><span><b>极板之间有多大电流</b>
+ <small>教材　麦克斯韦方程组　·　读电路</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/W4.html" class="mini-act" title="进入实验 · 同一回路换个积分面"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>充电与通量</a>
+ <a href="../videos/v55.html" class="mini-act" aria-label="播放 V55 · 板间没有导线，电流怎么算" title="板间没有导线，电流怎么算"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V55</a><a href="../videos/v03.html" class="mini-act" aria-label="播放 V03 · 波峰变高和变密，哪次能流更大" title="波峰变高和变密，哪次能流更大"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V03</a>
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/2.1.3.html" class="topic-left"><span class="idtag ">2.1.3</span><span><b>一块面料能证明什么</b>
+ <small>教材　研讨：防辐射孕妇装的必要性　·　审证据</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/W5.html" class="mini-act" title="进入实验 · 电场降到一成，能流还剩多少"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>样片前后</a>
+ 
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/2.1.4.html" class="topic-left"><span class="idtag ">2.1.4</span><span><b>从静止的波节测波速</b>
+ <small>教材　麦克斯韦理论突破的启示　·　反推波速</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/W2.html" class="mini-act" title="进入实验 · 沿滑轨寻找不动的波节"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>驻波测速</a>
+ <a href="../videos/v04.html" class="mini-act" aria-label="播放 V04 · 波节没移动，怎么测出波速" title="波节没移动，怎么测出波速"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V04</a>
+ </div>
+ </li></ul></details>
+   </article></div></section>
+ <section class="block"><div class="titleline"><h2>本章实验</h2><div class="title-actions"><a class="textlink" href="../labs.html?ch=2">全部 5 个<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div></div>
+ <div class="labshelf  "><article class="lab-tile"><a href="../labs/W2.html">
+  <div class="lab-still" style="--field:#edf3f4"><img class="lab" alt="" src="../assets/labs/W2.webp" loading="lazy" decoding="async" width="720" height="420"></div>
+  <div class="lab-des"><span class="tinyline"><span class="idtag ">W2</span><span>标尺实验</span></span>
+  <h3>沿滑轨寻找不动的波节 <svg aria-hidden="true" class="ico i-arrow" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></h3>
+  <p>当探头经过四个连续的信号极小点，第一点到第四点之间有几个半波长？</p></div></a></article><article class="lab-tile"><a href="../labs/W3.html">
+  <div class="lab-still" style="--field:#f8f3e8"><img class="lab" alt="" src="../assets/labs/W3.webp" loading="lazy" decoding="async" width="720" height="420"></div>
+  <div class="lab-des"><span class="tinyline"><span class="idtag ">W3</span><span>史料读数</span></span>
+  <h3>麦克斯韦的两把测速尺 <svg aria-hidden="true" class="ico i-arrow" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></h3>
+  <p>若两边都只显示 30 万千米每秒，原始读数的差值也为零吗？</p></div></a></article><article class="lab-tile"><a href="../labs/W1.html">
+  <div class="lab-still" style="--field:#09252d"><img class="lab" alt="" src="../assets/labs/W1.webp" loading="lazy" decoding="async" width="720" height="420"></div>
+  <div class="lab-des"><span class="tinyline"><span class="idtag ">W1</span><span>双轴读数</span></span>
+  <h3>同一个探头，读位置和时间 <svg aria-hidden="true" class="ico i-arrow" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></h3>
+  <p>电场峰值加倍，或只把频率加倍，哪次使平均能流密度变成四倍？</p></div></a></article></div></section>
+ <div class="bridge block"><div><div class="kicker">带到下一章</div><p>同一频率的电磁波可以有不同的强弱。一个处在热平衡中的物体，会怎样把能量分给不同的运动方式？</p></div><a class="btn main" href="../chapters/03.html" >统计力学<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div>
+ <nav class="trail block" aria-label="前后章"><a href="../chapters/01.html"><svg aria-hidden="true" class="ico i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12h-16m6.4-6.5L4 12l6.9 6.5"/></svg><span><small>上一章　1</small>牛顿力学</span></a><a href="../chapters/03.html" class="to-right"><span><small>下一章　3</small>统计力学</span><svg aria-hidden="true" class="ico i-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></nav><dialog id="mp" aria-labelledby="mp-name" class="mp">
+ <header class="mp-head"><div><b>第 2 章</b><span>电动力学</span></div>
+ <div><a href="../print/chapters.pdf#page=2" target="_blank" rel="noopener" class="textlink"><svg aria-hidden="true" class="ico i-print" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5m0 9h3V8H3v9h3m0-4h12v8H6z"/></svg><span>纸本章图</span></a>
+ <button class="btn border compact" type="button" data-act="dismiss" aria-label="关闭本章关系图">回到章节 <svg aria-hidden="true" class="ico i-close" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div></header>
+ <div class="mp-scroll">
+ <h2 id="mp-name" tabindex="-1">电场怎样参与电磁波的传播？测波速和测能流，分别要从探头上读出什么？</h2>
+ <div class="mp-layout"><div class="mp-canvas">
+ <div class="mp-prompt"><span>点小目看实验，点箭头上的文字看关系。</span><span>4 个小目　3 条关系</span></div>
+ <svg xmlns="http://www.w3.org/2000/svg" class="mp-field" viewBox="0 0 1140 426" role="group" aria-label="电动力学的知识关系。可选择小目和箭头上的关系。">
+ <defs><marker id="mp-arrow" markerWidth="5" markerHeight="6" refX="4.8" refY="3" orient="auto"><path d="M0 0L5 3L0 6Z" fill="#446273"/></marker></defs><g class="mp-wire" data-wire="0"><polyline points="570,92 570,174" marker-end="url(#mp-arrow)"/></g><g class="mp-wire" data-wire="1"><polyline points="570,252 570,269 268,269 268,334" marker-end="url(#mp-arrow)"/></g><g class="mp-wire" data-wire="2"><polyline points="570,252 570,269 872,269 872,334" marker-end="url(#mp-arrow)"/></g><g class="mp-cell" data-node="0" tabindex="0" role="button" aria-label="2.1.1 电学与光学测速" aria-pressed="false">
+  <rect x="448" y="14" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="570" y="46">2.1.1　 W3 · V04</text>
+  <text class="mp-title" x="570" y="76">电学与光学测速</text></g><g class="mp-cell" data-node="1" tabindex="0" role="button" aria-label="2.1.2 位移电流与电磁波" aria-pressed="false">
+  <rect x="448" y="174" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="570" y="206">2.1.2　 W4 · V55</text>
+  <text class="mp-title" x="570" y="236">位移电流与电磁波</text></g><g class="mp-cell" data-node="2" tabindex="0" role="button" aria-label="2.1.4 从波节反推波速" aria-pressed="false">
+  <rect x="146" y="334" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="268" y="366">2.1.4　 W2 · V04</text>
+  <text class="mp-title" x="268" y="396">从波节反推波速</text></g><g class="mp-cell" data-node="3" tabindex="0" role="button" aria-label="2.1.3 从场强估算能流" aria-pressed="false">
+  <rect x="750" y="334" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="872" y="366">2.1.3　 W5 · V03</text>
+  <text class="mp-title" x="872" y="396">从场强估算能流</text></g><g class="mp-label" data-edge="0" data-rel="检验" tabindex="0" role="button" aria-label="2.1.1 追问速度来源 2.1.2" aria-pressed="false">
+  <rect x="506.9" y="114" width="126.19999999999999" height="38" rx="4"/>
+  <text x="570" y="139.5">追问速度来源</text></g><g class="mp-label" data-edge="1" data-rel="检验" tabindex="0" role="button" aria-label="2.1.2 量波节间距 2.1.4" aria-pressed="false">
+  <rect x="214.25" y="274" width="107.5" height="38" rx="4"/>
+  <text x="268" y="299.5">量波节间距</text></g><g class="mp-label" data-edge="2" data-rel="推导" tabindex="0" role="button" aria-label="2.1.2 对能流取平均 2.1.3" aria-pressed="false">
+  <rect x="808.9" y="274" width="126.19999999999999" height="38" rx="4"/>
+  <text x="872" y="299.5">对能流取平均</text></g></svg>
+ <div class="mp-list" aria-label="按小目查看本章关系">
+ <label for="mp-pick">选择小目或关系</label>
+ <select id="mp-pick">
+ <option value="all">本章概览</option>
+ <optgroup label="小目"><option value="p0">2.1.1 电学与光学测速</option><option value="p1">2.1.2 位移电流与电磁波</option><option value="p2">2.1.4 从波节反推波速</option><option value="p3">2.1.3 从场强估算能流</option></optgroup>
+ <optgroup label="关系"><option value="e0">2.1.1　追问速度来源　2.1.2</option><option value="e1">2.1.2　量波节间距　2.1.4</option><option value="e2">2.1.2　对能流取平均　2.1.3</option></optgroup>
+ </select>
+ <nav><button type="button" data-node="0" aria-pressed="false"><b>2.1.1</b><span>电学与光学测速</span></button><button type="button" data-node="1" aria-pressed="false"><b>2.1.2</b><span>位移电流与电磁波</span></button><button type="button" data-node="2" aria-pressed="false"><b>2.1.4</b><span>从波节反推波速</span></button><button type="button" data-node="3" aria-pressed="false"><b>2.1.3</b><span>从场强估算能流</span></button></nav></div>
+ </div><aside class="mp-read" id="mp-read" aria-live="polite"></aside>
+ </div></div>
+ <footer class="mp-bottom"><button type="button" class="btn plain" id="mp-over">章图概览</button>
+ <div><button type="button" class="btn border" id="mp-back"><svg aria-hidden="true" class="ico i-back" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12h-16m6.4-6.5L4 12l6.9 6.5"/></svg> 上一条</button>
+ <span id="mp-count">0 / 3</span>
+ <button type="button" class="btn main" id="mp-next"><span>顺着关系看</span> <svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></button></div></footer>
+ <script type="application/json" id="mp-data">{"id":2,"ask":"电场怎样参与电磁波的传播？测波速和测能流，分别要从探头上读出什么？","from":"先比较两种独立测量得到的速度，再问场方程怎样把电场、磁场和光联系起来。","conclude":"波速可以由频率和波长求出。由场强推算平均能流还要辨明传播方向，尤其要检查有没有反射波。","edges":[{"a":"2.1.1","b":"2.1.2","how":"两种测速结果接近，试把平面波代入真空麦克斯韦方程，看电磁常数能否给出光速。","kind":"检验","reason":"追问速度来源","i":0,"j":1,"points":[[570,92],[570,174]],"x":570,"y":133,"k":0,"width":126.19999999999999},{"a":"2.1.2","b":"2.1.4","how":"让入射波与反射波叠加，从连续波节的位置还原波长，用已知频率检验波速关系。","kind":"检验","reason":"量波节间距","i":1,"j":2,"points":[[570,252],[570,269],[268,269],[268,334]],"x":268,"y":293,"k":0,"width":107.5},{"a":"2.1.2","b":"2.1.3","how":"对单列平面行波，用波阻抗把磁场换成电场，再将瞬时能流密度按周期平均。","kind":"推导","reason":"对能流取平均","i":1,"j":3,"points":[[570,252],[570,269],[872,269],[872,334]],"x":872,"y":293,"k":0,"width":126.19999999999999}],"nodes":[{"id":"2.1.1","caption":"电学与光学测速","idea":"麦克斯韦把电学推算的波速与独立测得的光速比较，以后者为基准，两数相差约 4.3%。","clip":"v04","lab":"W3","x":570,"y":53,"sec":"2.1","labEntry":"labs/W3.html","labTitle":"麦克斯韦的两把测速尺","clipTitle":"波节没移动，怎么测出波速","clipEntry":"videos/v04.html?pause=1","dedicated":false,"stamp":"00:18","question":"topics/2.1.1.html","tag":"麦克斯韦与光速"},{"id":"2.1.2","caption":"位移电流与电磁波","idea":"理想平行板电容器缓慢充电时，真空间隙中的位移电流等于导线电流，位移电流项也进入波动方程。","clip":"v55","lab":"W4","x":570,"y":213,"sec":"2.1","labEntry":"labs/W4.html","labTitle":"同一回路换个积分面","clipTitle":"板间没有导线，电流怎么算","clipEntry":"videos/v55.html?pause=1","dedicated":true,"stamp":"00:09","question":"topics/2.1.2.html","tag":"场与位移电流"},{"id":"2.1.4","caption":"从波节反推波速","idea":"正入射微波形成驻波，相邻电场波节相隔半个波长，频率乘波长得到入射行波的速率。","clip":"v04","lab":"W2","x":268,"y":373,"sec":"2.1","labEntry":"labs/W2.html","labTitle":"沿滑轨寻找不动的波节","clipTitle":"波节没移动，怎么测出波速","clipEntry":"videos/v04.html?pause=1","dedicated":true,"stamp":"00:18","question":"topics/2.1.4.html","tag":"理论的独立检验"},{"id":"2.1.3","caption":"从场强估算能流","idea":"同一频率、同一介质中的平面行波，电场有效值降到原来的十分之一，平均功率密度降到百分之一。","clip":"v03","lab":"W5","x":872,"y":373,"sec":"2.1","labEntry":"labs/W5.html","labTitle":"电场降到一成，能流还剩多少","clipTitle":"波峰变高和变密，哪次能流更大","clipEntry":"videos/v03.html?pause=1","dedicated":false,"stamp":"00:17","question":"topics/2.1.3.html","tag":"屏蔽测量"}],"title":"电动力学","size":[1140,426],"w":244,"h":78}</script>
+ </dialog></div>
+</main>
+<footer class="site-foot"><div class="limit"><div class="foot-main"><a class="foot-brand" href="../index.html"><svg class="sigil" aria-hidden="true" width="36" height="24.12" viewBox="0 0 60 40" fill="none" stroke-width="2.8" stroke-linecap="round"><path d="M2 20C13 20 12 3 20 3s10 34 20 34 9-17 18-17" stroke="currentColor"/><path d="M2 20c11 0 10 13 18 13S30 7 40 7s9 13 18 13" stroke="#138489"/><circle cx="30" cy="20" r="3.4" fill="currentColor"/></svg> 江老师量子力学</a><div class="foot-links"><a href="../contents.html">完整目录</a><a href="../teacher.html">备课</a><a href="../resources.html">纸本与下载</a><a href="../notebook.html">实验记录</a><a href="../contribute.html">学生共建</a><a href="../feedback.html">教材反馈</a><a href="../about.html">说明与来源</a></div><a href="#top" aria-label="回到页首" class="totop"><svg aria-hidden="true" class="ico i-up" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 15 7-7 7 7"/></svg></a></div><div class="foot-note"><span>学生试作，供课程组讨论</span><span>实验数据为教学示例，文献与手录数据另有标注。</span></div></div></footer>
+<dialog class="finder" id="search-dialog" aria-labelledby="finder-name"><div class="dialog-head"><span class="sr" id="finder-name">站内查找</span>
+ <label><svg aria-hidden="true" class="ico i-search" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input autofocus type="search" id="search-field" maxlength="220" placeholder="试试 4.2、T1、衍射或模量" aria-label="搜索教材、实验、短片和工程案例" autocomplete="off" spellcheck="false"></label>
+ <button type="button" class="icobtn" data-act="dismiss" aria-label="关闭搜索"><svg aria-hidden="true" class="ico i-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+ <div class="find-box"><div id="result-message" class="find-tip" role="status"></div><div id="find-results"></div></div>
+ <div class="find-foot"><span>按节号或名称查找，同一包内即可用</span><a href="../contents.html">完整目录 <svg aria-hidden="true" class="ico i-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div></dialog>
+ <dialog class="drawer" id="course-drawer" aria-labelledby="drawer-name">
+ <div class="dialog-head"><h2 id="drawer-name">江老师量子力学</h2><button type="button" class="icobtn" data-act="dismiss" aria-label="关闭目录"><svg aria-hidden="true" class="ico i-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+ <div class="drawer-scroll"><nav class="drawer-nav" aria-label="课程导航"><a href="../index.html">章节</a><a href="../labs.html">虚拟实验</a><a href="../videos.html">课堂短片</a><a href="../history.html">历史长卷</a><a href="../engineering.html">工程索引</a><a href="../teacher.html">备课</a></nav>
+ <div class="drawer-c"> <a class="drawer-h" href="../chapters/01.html"><b>01</b>牛顿力学<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/1.1.html"><span>1.1</span>牛顿力学</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/02.html"><b>02</b>电动力学<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/2.1.html"><span>2.1</span>电磁波理论</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/03.html"><b>03</b>统计力学<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/3.1.html"><span>3.1</span>玻耳兹曼分布</a><a href="../sections/3.2.html"><span>3.2</span>能量均分定理</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/04.html"><b>04</b>思想萌芽阶段<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/4.1.html"><span>4.1</span>黑体辐射</a><a href="../sections/4.2.html"><span>4.2</span>光电效应</a><a href="../sections/4.3.html"><span>4.3</span>原子模型</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/05.html"><b>05</b>理论发展阶段<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/5.1.html"><span>5.1</span>片段化的量子解释阶段</a><a href="../sections/5.2.html"><span>5.2</span>矩阵力学</a><a href="../sections/5.3.html"><span>5.3</span>波函数</a><a href="../sections/5.4.html"><span>5.4</span>费曼路径积分理论</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/06.html"><b>06</b>理论应用阶段<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/6.1.html"><span>6.1</span>量子力学原子模型</a><a href="../sections/6.2.html"><span>6.2</span>施特恩–格拉赫实验与磁矩</a><a href="../sections/6.3.html"><span>6.3</span>电子双缝干涉</a><a href="../sections/6.4.html"><span>6.4</span>阿哈罗诺夫–玻姆效应</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/07.html"><b>07</b>技术应用阶段<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/7.1.html"><span>7.1</span>第一性原理方法</a><a href="../sections/7.2.html"><span>7.2</span>半导体技术</a><a href="../sections/7.3.html"><span>7.3</span>计算机硬盘</a><a href="../sections/7.4.html"><span>7.4</span>激光</a><a href="../sections/7.5.html"><span>7.5</span>扫描隧穿显微镜（STM）</a><a href="../sections/7.6.html"><span>7.6</span>辐射与健康</a></div>
+ <div class="drawer-links"><a class="textlink" href="../contents.html">全部教材小目<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../scale.html">跨章量级表<svg aria-hidden="true" class="ico i-table" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="16" rx="1"/><path d="M3 9h18M3 14h18M9 9v11"/></svg></a><a class="textlink" href="../boards.html">分步板书<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../data.html">数据对照<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../resources.html">书页与下载<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../classroom.html">课堂讨论<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../showcase.html">试讲路线<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div></div>
+ </dialog><div id="notifier" role="status" aria-live="polite" hidden></div>
+</body></html>

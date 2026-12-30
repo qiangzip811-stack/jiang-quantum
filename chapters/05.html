@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="zh-CN" data-ch="5" data-kind="chapter" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="谱线能告诉我们两个能级相差多少。要预测每条线会收到多少光子，还需要从初态算出到达不同末态的概率。">
+<title>第 5 章 · 理论发展阶段 · 江老师量子力学</title>
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/cards.css">
+<link rel="stylesheet" href="../assets/css/entry.css">
+<link rel="stylesheet" href="../assets/css/connections.css">
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/runtime.js"></script>
+<script defer src="../assets/js/opening-art.js"></script>
+<script defer src="../assets/js/opening.js"></script>
+<script defer src="../assets/js/connections.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">跳到正文</a><header class="site-head" id="top"><div class="limit navline">
+ <a class="brand" href="../index.html" aria-label="江老师量子力学，回到章节首页"><svg class="sigil" aria-hidden="true" width="42" height="28.14" viewBox="0 0 60 40" fill="none" stroke-width="2.8" stroke-linecap="round"><path d="M2 20C13 20 12 3 20 3s10 34 20 34 9-17 18-17" stroke="currentColor"/><path d="M2 20c11 0 10 13 18 13S30 7 40 7s9 13 18 13" stroke="#138489"/><circle cx="30" cy="20" r="3.4" fill="currentColor"/></svg><span>江老师量子力学</span></a>
+ <nav class="main-nav" aria-label="全站导航"><a href="../index.html" aria-current="page">章节</a><a href="../labs.html" >虚拟实验</a><a href="../videos.html" >课堂短片</a><a href="../history.html" >历史长卷</a><a href="../engineering.html" >工程索引</a><a href="../teacher.html" >备课</a></nav>
+ <div class="nav-tools">
+ <button type="button" class="find-open" aria-label="搜索节号、题号或关键词" aria-haspopup="dialog" data-act="search"><svg aria-hidden="true" class="ico i-search" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><span>搜题号或关键词</span><kbd>/</kbd></button>
+ <button type="button" class="nav-browse" data-act="contents" aria-label="打开全书目录" aria-haspopup="dialog"><svg aria-hidden="true" class="ico i-list" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5h13M8 12h13M8 19h13M3 5h.7M3 12h.7M3 19h.7"/></svg><span>目录</span></button>
+ </div></div></header>
+<main id="content" tabindex="-1" class="main ">
+<div class="limit">
+ <div class="chapter-line"><a class="return" href="../index.html"><svg aria-hidden="true" class="ico i-back" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12h-16m6.4-6.5L4 12l6.9 6.5"/></svg> 七章首页</a>
+ <nav aria-label="切换章节"><a href="../chapters/01.html" title="牛顿力学" aria-label="第 1 章 牛顿力学" >01</a><a href="../chapters/02.html" title="电动力学" aria-label="第 2 章 电动力学" >02</a><a href="../chapters/03.html" title="统计力学" aria-label="第 3 章 统计力学" >03</a><a href="../chapters/04.html" title="思想萌芽阶段" aria-label="第 4 章 思想萌芽阶段" >04</a><a href="../chapters/05.html" title="理论发展阶段" aria-label="第 5 章 理论发展阶段" aria-current="page">05</a><a href="../chapters/06.html" title="理论应用阶段" aria-label="第 6 章 理论应用阶段" >06</a><a href="../chapters/07.html" title="技术应用阶段" aria-label="第 7 章 技术应用阶段" >07</a></nav></div>
+ <div class="chapter-intro">
+ <div class="chapter-text"><div class="big-num"><b>05</b><span>矩阵、波函数与路径</span></div>
+ <h1>理论发展阶段</h1><p class="lead">谱线能告诉我们两个能级相差多少。要预测每条线会收到多少光子，还需要从初态算出到达不同末态的概率。</p>
+ <div class="chapter-pick"><a href="../sections/5.1.html"><span>5.1</span>片段化的量子解释阶段<svg aria-hidden="true" class="ico i-next" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a><a href="../sections/5.2.html"><span>5.2</span>矩阵力学<svg aria-hidden="true" class="ico i-next" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a><a href="../sections/5.3.html"><span>5.3</span>波函数<svg aria-hidden="true" class="ico i-next" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a><a href="../sections/5.4.html"><span>5.4</span>费曼路径积分理论<svg aria-hidden="true" class="ico i-next" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a></div>
+ </div>
+ <figure class="opener" aria-label="章首互动">
+ <div class="opener-field" data-opening="5">
+ <img class="opening-art" alt="波包的相位" src="../assets/art/c5.webp" decoding="async" >
+ <canvas width="960" height="432" aria-label="几列延伸得很远的波，怎样叠出一个局部的峰？" id="opening" hidden></canvas>
+ <div id="opening-badge" aria-hidden="true"></div></div>
+ <figcaption class="opening-caption"><div><b>几列延伸得很远的波，怎样叠出一个局部的峰？</b><div class="opener-buttons" id="opening-control"></div></div>
+ <output id="opening-result" aria-live="polite"></output></figcaption>
+ <div class="opener-follow"><p class="subtle" id="opening-note"></p><a class="textlink" href="../labs.html" id="opener-lab">接着做实验 <svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div>
+ </figure></div>
+ <section aria-labelledby="routes" class="block c-routes">
+ <div class="titleline"><h2 id="routes">本章内容</h2><div class="resource-summary"><span>18 题</span><span>20 个实验</span><span>14 条短片</span></div><div class="title-actions"><button type="button" id="open-map" aria-haspopup="dialog" aria-controls="mp"><svg aria-hidden="true" class="ico i-layers" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 10 5-10 5L2 8zm-10 9 10 5 10-5M2 16l10 5 10-5"/></svg> 本章关系图</button><a class="textlink" href="../teacher.html#ch-5">本章备课<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div></div>
+ <div class="section-list"><article class="chapter-section" id="s5.1">
+    <a class="sec-label" href="../sections/5.1.html"><span class="idtag ">5.1</span><h3>片段化的量子解释阶段</h3><svg aria-hidden="true" class="ico i-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+    <div class="section-dek"><p>算出谱线位置就够了吗</p><div class="resource-summary"><span>1 题</span><span>2 个实验</span><span>2 条短片</span></div></div>
+    <div class="sec-fast">
+    <a href="../labs/X1.html"><svg aria-hidden="true" class="ico i-lab" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg><span>四份记录</span></a>
+    <a href="../videos/v12.html"><svg aria-hidden="true" class="ico i-movie" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg><span>三份记录能拼成一个理论吗</span><small>00:38</small></a>
+    </div>
+    <details class="sec-topics"><summary>1 道题 <svg aria-hidden="true" class="ico i-down" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary><ul class="topic-list"><li class="topic-row">
+ <a href="../topics/5.1.1.html" class="topic-left"><span class="idtag ">5.1.1</span><span><b>让两个模型给出不同答案</b>
+ <small>教材　研讨：如何统一片段化解释　·　选证据</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/X10.html" class="mini-act" title="进入实验 · 能量表和光子数，哪一个给出分支比"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>谱线与计数</a>
+ <a href="../videos/v62.html" class="mini-act" aria-label="播放 V62 · 探测信号三比一，光子数也是吗" title="探测信号三比一，光子数也是吗"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V62</a><a href="../videos/v12.html" class="mini-act" aria-label="播放 V12 · 三份记录能拼成一个理论吗" title="三份记录能拼成一个理论吗"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V12</a>
+ </div>
+ </li></ul></details>
+   </article><article class="chapter-section" id="s5.2">
+    <a class="sec-label" href="../sections/5.2.html"><span class="idtag ">5.2</span><h3>矩阵力学</h3><svg aria-hidden="true" class="ico i-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+    <div class="section-dek"><p>两步操作能不能交换</p><div class="resource-summary"><span>9 题</span><span>10 个实验</span><span>6 条短片</span></div></div>
+    <div class="sec-fast">
+    <a href="../labs/U2.html"><svg aria-hidden="true" class="ico i-lab" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg><span>逐个叠波</span></a>
+    <a href="../videos/v14.html"><svg aria-hidden="true" class="ico i-movie" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg><span>把第三个波、第四个波加进来</span><small>00:41</small></a>
+    </div>
+    <details class="sec-topics"><summary>9 道题 <svg aria-hidden="true" class="ico i-down" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary><ul class="topic-list"><li class="topic-row">
+ <a href="../topics/5.2.1.html" class="topic-left"><span class="idtag ">5.2.1</span><span><b>海森伯为什么要记两个编号</b>
+ <small>教材　海森伯小传　·　算频率</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/X4.html" class="mini-act" title="进入实验 · 用起止编号接上两段跃迁"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>双下标频率</a>
+ 
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/5.2.2.html" class="topic-left"><span class="idtag ">5.2.2</span><span><b>玻恩怎样把振幅变成计数</b>
+ <small>教材　玻恩小传　·　估算</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/X5.html" class="mini-act" title="进入实验 · 把复振幅变成两出口的计数"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>玻恩计数</a>
+ 
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/5.2.3.html" class="topic-left"><span class="idtag ">5.2.3</span><span><b>中间状态怎样进入乘法</b>
+ <small>教材　矩阵力学的建立　·　算振幅</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/X9.html" class="mini-act" title="进入实验 · 两步运算，中途记录会怎样"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>两步振幅相加</a>
+ <a href="../videos/v65.html" class="mini-act" aria-label="播放 V65 · 中途留下记录，出口会变亮吗" title="中途留下记录，出口会变亮吗"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V65</a>
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/5.2.4.html" class="topic-left"><span class="idtag ">5.2.4</span><span><b>补齐一个可观测量矩阵</b>
+ <small>教材　矩阵力学的基本原理　·　补矩阵</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/X7.html" class="mini-act" title="进入实验 · 在复平面上补齐一个厄米矩阵"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>复矩阵检验</a>
+ <a href="../videos/v63.html" class="mini-act" aria-label="播放 V63 · 补齐一个可观测量矩阵" title="补齐一个可观测量矩阵"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V63</a>
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/5.2.5.html" class="topic-left"><span class="idtag ">5.2.5</span><span><b>求位置算符的变化率</b>
+ <small>教材　海森伯运动方程　·　推一步</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/X6.html" class="mini-act" title="进入实验 · 让位置算符随时间演化"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>算符与均值</a>
+ 
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/5.2.6.html" class="topic-left"><span class="idtag ">5.2.6</span><span><b>两行两列能装下正则对易关系吗</b>
+ <small>教材　正则对易关系与量子化规则　·　查矩阵恒等式</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/X7.html?p=4" class="mini-act" title="进入实验 · 在复平面上补齐一个厄米矩阵"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>复矩阵检验</a>
+ <a href="../videos/v13.html" class="mini-act" aria-label="播放 V13 · 换一步次序，为什么多了一项" title="换一步次序，为什么多了一项"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V13</a>
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/5.2.7.html" class="topic-left"><span class="idtag ">5.2.7</span><span><b>把位置分布压窄一半</b>
+ <small>教材　不确定性原理　·　辨下界</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/U1.html" class="mini-act" title="进入实验 · 给同一位置分布换一个相位"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>相位与展宽</a>
+ <a href="../videos/v15.html" class="mini-act" aria-label="播放 V15 · 位置图一样，动量图也一样吗" title="位置图一样，动量图也一样吗"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V15</a><a href="../videos/v14.html" class="mini-act" aria-label="播放 V14 · 把第三个波、第四个波加进来" title="把第三个波、第四个波加进来"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V14</a>
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/5.2.8.html" class="topic-left"><span class="idtag ">5.2.8</span><span><b>同一算符换一组基</b>
+ <small>教材　表象与矩阵　·　换表象</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/X8.html" class="mini-act" title="进入实验 · 把算符的一列换到新基里"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>算符换基</a>
+ <a href="../videos/v64.html" class="mini-act" aria-label="播放 V64 · 换一组基，第一列从哪里来" title="换一组基，第一列从哪里来"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V64</a>
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/5.2.9.html" class="topic-left"><span class="idtag ">5.2.9</span><span><b>操作顺序不同，读数就不同吗</b>
+ <small>教材　典型代数例子　·　辨相位</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/X2.html?p=3" class="mini-act" title="进入实验 · 把两个矩阵的先后次序交换"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>矩阵换序</a>
+ 
+ </div>
+ </li></ul></details>
+   </article><article class="chapter-section" id="s5.3">
+    <a class="sec-label" href="../sections/5.3.html"><span class="idtag ">5.3</span><h3>波函数</h3><svg aria-hidden="true" class="ico i-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+    <div class="section-dek"><p>从波函数读出哪一种概率</p><div class="resource-summary"><span>5 题</span><span>5 个实验</span><span>4 条短片</span></div></div>
+    <div class="sec-fast">
+    <a href="../labs/D1.html"><svg aria-hidden="true" class="ico i-lab" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg><span>衍射环测量</span></a>
+    <a href="../videos/v16.html"><svg aria-hidden="true" class="ico i-movie" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg><span>荧光屏上的两圈从哪儿来</span><small>00:39</small></a>
+    </div>
+    <details class="sec-topics"><summary>5 道题 <svg aria-hidden="true" class="ico i-down" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary><ul class="topic-list"><li class="topic-row">
+ <a href="../topics/5.3.1.html" class="topic-left"><span class="idtag ">5.3.1</span><span><b>换个表象，概率为何变了？</b>
+ <small>教材　薛定谔小传　·　查计算</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/D3.html" class="mini-act" title="进入实验 · 换了表象，探头还在原位吗"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>同一探头换基</a>
+ 
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/5.3.2.html" class="topic-left"><span class="idtag ">5.3.2</span><span><b>电压升高，波长怎样缩短</b>
+ <small>教材　波粒二象性　·　算比例</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/F2.html?p=3" class="mini-act" title="进入实验 · 跨过几条亮纹量一次间距"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>亮纹读尺</a>
+ <a href="../videos/v16.html" class="mini-act" aria-label="播放 V16 · 荧光屏上的两圈从哪儿来" title="荧光屏上的两圈从哪儿来"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V16</a><a href="../videos/v17.html" class="mini-act" aria-label="播放 V17 · 升高电压，两圈往哪儿走" title="升高电压，两圈往哪儿走"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V17</a><a href="../videos/v18.html" class="mini-act" aria-label="播放 V18 · 只看亮环右端，够不够" title="只看亮环右端，够不够"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V18</a>
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/5.3.3.html" class="topic-left"><span class="idtag ">5.3.3</span><span><b>屏幕一点的明暗周期</b>
+ <small>教材　薛定谔方程　·　算周期</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/D5.html" class="mini-act" title="进入实验 · 固定一点，量出两态的拍频"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>定点测拍频</a>
+ <a href="../videos/v66.html" class="mini-act" aria-label="播放 V66 · 势阱里，什么量真的不随时间变" title="势阱里，什么量真的不随时间变"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V66</a>
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/5.3.4.html" class="topic-left"><span class="idtag ">5.3.4</span><span><b>井里只有一个内部节点</b>
+ <small>教材　定态薛定谔方程　·　辨驻波</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/D2.html" class="mini-act" title="进入实验 · 势阱里，定态的什么量不动"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>势阱中的定态</a>
+ 
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/5.3.5.html" class="topic-left"><span class="idtag ">5.3.5</span><span><b>最密的区间收得最多吗</b>
+ <small>教材　波函数的物理意义　·　读分布</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/D4.html" class="mini-act" title="进入实验 · 哪一段能接到更多粒子"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>区间与面积</a>
+ 
+ </div>
+ </li></ul></details>
+   </article><article class="chapter-section" id="s5.4">
+    <a class="sec-label" href="../sections/5.4.html"><span class="idtag ">5.4</span><h3>费曼路径积分理论</h3><svg aria-hidden="true" class="ico i-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+    <div class="section-dek"><p>为什么连弯路也要算</p><div class="resource-summary"><span>3 题</span><span>3 个实验</span><span>2 条短片</span></div></div>
+    <div class="sec-fast">
+    <a href="../labs/A1.html"><svg aria-hidden="true" class="ico i-lab" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg><span>路径与相位</span></a>
+    <a href="../videos/v22.html"><svg aria-hidden="true" class="ico i-movie" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg><span>多加两条路径，合成振幅会变小吗</span><small>00:43</small></a>
+    </div>
+    <details class="sec-topics"><summary>3 道题 <svg aria-hidden="true" class="ico i-down" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary><ul class="topic-list"><li class="topic-row">
+ <a href="../topics/5.4.1.html" class="topic-left"><span class="idtag ">5.4.1</span><span><b>画面里的一条细线代表什么</b>
+ <small>教材　费曼小传　·　读示意图</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/A3.html" class="mini-act" title="进入实验 · 只看一个出口，能认出哪条路"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>路径与记录</a>
+ 
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/5.4.2.html" class="topic-left"><span class="idtag ">5.4.2</span><span><b>同样的路程分两种走法</b>
+ <small>教材　最小作用量原理　·　比作用量</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/A4.html" class="mini-act" title="进入实验 · 晚出发，能用更小的作用量赶到吗"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>两条试探路径</a>
+ <a href="../videos/v67.html" class="mini-act" aria-label="播放 V67 · 停一半时间，作用量会更小吗" title="停一半时间，作用量会更小吗"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V67</a>
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/5.4.3.html" class="topic-left"><span class="idtag ">5.4.3</span><span><b>少算相位会差多少</b>
+ <small>教材　路径积分　·　合振幅</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/X9.html?p=2" class="mini-act" title="进入实验 · 两步运算，中途记录会怎样"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>两步振幅相加</a>
+ <a href="../videos/v22.html" class="mini-act" aria-label="播放 V22 · 多加两条路径，合成振幅会变小吗" title="多加两条路径，合成振幅会变小吗"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V22</a>
+ </div>
+ </li></ul></details>
+   </article></div></section>
+ <section class="block"><div class="titleline"><h2>本章实验</h2><div class="title-actions"><a class="textlink" href="../labs.html?ch=5">全部 20 个<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div></div>
+ <div class="labshelf  "><article class="lab-tile"><a href="../labs/U2.html">
+  <div class="lab-still" style="--field:#0b1b32"><img class="lab" alt="" src="../assets/labs/U2.webp" loading="lazy" decoding="async" width="720" height="420"></div>
+  <div class="lab-des"><span class="tinyline"><span class="idtag ">U2</span><span>波包合成</span></span>
+  <h3>把平面波一个个叠成波包 <svg aria-hidden="true" class="ico i-arrow" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></h3>
+  <p>保持波数间隔不变，从四个分量加到十六个，主峰宽度和相邻主峰间距会一起缩小吗？</p></div></a></article><article class="lab-tile"><a href="../labs/X1.html">
+  <div class="lab-still" style="--field:#f2edde"><img class="lab" alt="" src="../assets/labs/X1.webp" loading="lazy" decoding="async" width="720" height="420"></div>
+  <div class="lab-des"><span class="tinyline"><span class="idtag ">X1</span><span>证据研讨</span></span>
+  <h3>翻开四份记录做一次预判 <svg aria-hidden="true" class="ico i-arrow" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></h3>
+  <p>哪些结论只靠谱线位置就能得出，哪些还需要知道光子数？</p></div></a></article><article class="lab-tile"><a href="../labs/X10.html">
+  <div class="lab-still" style="--field:#101b31"><img class="lab" alt="" src="../assets/labs/X10.webp" loading="lazy" decoding="async" width="720" height="420"></div>
+  <div class="lab-des"><span class="tinyline"><span class="idtag ">X10</span><span>仪器校正</span></span>
+  <h3>能量表和光子数，哪一个给出分支比 <svg aria-hidden="true" class="ico i-arrow" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></h3>
+  <p>两条线收到的光子数一样，能量型探测器的信号也一定相等吗？</p></div></a></article></div></section>
+ <div class="bridge block"><div><div class="kicker">带到下一章</div><p>带着这些计算规则进入实验室。先看氢原子在哪些半径更容易找到电子，再看电子双缝屏上的分布怎样长出来。</p></div><a class="btn main" href="../chapters/06.html" >理论应用阶段<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div>
+ <nav class="trail block" aria-label="前后章"><a href="../chapters/04.html"><svg aria-hidden="true" class="ico i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12h-16m6.4-6.5L4 12l6.9 6.5"/></svg><span><small>上一章　4</small>思想萌芽阶段</span></a><a href="../chapters/06.html" class="to-right"><span><small>下一章　6</small>理论应用阶段</span><svg aria-hidden="true" class="ico i-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></nav><dialog id="mp" aria-labelledby="mp-name" class="mp">
+ <header class="mp-head"><div><b>第 5 章</b><span>理论发展阶段</span></div>
+ <div><a href="../print/chapters.pdf#page=5" target="_blank" rel="noopener" class="textlink"><svg aria-hidden="true" class="ico i-print" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5m0 9h3V8H3v9h3m0-4h12v8H6z"/></svg><span>纸本章图</span></a>
+ <button class="btn border compact" type="button" data-act="dismiss" aria-label="关闭本章关系图">回到章节 <svg aria-hidden="true" class="ico i-close" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div></header>
+ <div class="mp-scroll">
+ <h2 id="mp-name" tabindex="-1">能级差给出谱线位置，怎样从量子态算出探测器记录各种结果的概率？</h2>
+ <div class="mp-layout"><div class="mp-canvas">
+ <div class="mp-prompt"><span>点小目看实验，点箭头上的文字看关系。</span><span>8 个小目　7 条关系</span></div>
+ <svg xmlns="http://www.w3.org/2000/svg" class="mp-field" viewBox="0 0 1140 426" role="group" aria-label="理论发展阶段的知识关系。可选择小目和箭头上的关系。">
+ <defs><marker id="mp-arrow" markerWidth="5" markerHeight="6" refX="4.8" refY="3" orient="auto"><path d="M0 0L5 3L0 6Z" fill="#446273"/></marker></defs><g class="mp-wire" data-wire="0"><polyline points="277,53 448,53" marker-end="url(#mp-arrow)"/></g><g class="mp-wire" data-wire="1"><polyline points="570,92 570,109 155,109 155,174" marker-end="url(#mp-arrow)"/></g><g class="mp-wire" data-wire="2"><polyline points="155,252 155,334" marker-end="url(#mp-arrow)"/></g><g class="mp-wire" data-wire="3"><polyline points="155,252 155,269 513,269 513,334" marker-end="url(#mp-arrow)"/></g><g class="mp-wire" data-wire="4"><polyline points="570,92 570,174" marker-end="url(#mp-arrow)"/></g><g class="mp-wire" data-wire="5"><polyline points="570,92 570,109 916,109 916,174" marker-end="url(#mp-arrow)"/></g><g class="mp-wire" data-wire="6"><polyline points="1032,92 1032,174" marker-end="url(#mp-arrow)"/></g><g class="mp-cell" data-node="0" tabindex="0" role="button" aria-label="5.1.1 谱线位置与光子数" aria-pressed="false">
+  <rect x="33" y="14" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="155" y="46">5.1.1　 X1 · V12</text>
+  <text class="mp-title" x="155" y="76">谱线位置与光子数</text></g><g class="mp-cell" data-node="1" tabindex="0" role="button" aria-label="5.2.3 矩阵乘法与相干叠加" aria-pressed="false">
+  <rect x="448" y="14" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="570" y="46">5.2.3　 X9 · V65</text>
+  <text class="mp-title" x="570" y="76">矩阵乘法与相干叠加</text></g><g class="mp-cell" data-node="2" tabindex="0" role="button" aria-label="5.2.6 位置与动量的次序" aria-pressed="false">
+  <rect x="33" y="174" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="155" y="206">5.2.6　 X3 · V13</text>
+  <text class="mp-title" x="155" y="236">位置与动量的次序</text></g><g class="mp-cell" data-node="3" tabindex="0" role="button" aria-label="5.2.7 位置和动量的展宽" aria-pressed="false">
+  <rect x="33" y="334" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="155" y="366">5.2.7　 U1 · V15</text>
+  <text class="mp-title" x="155" y="396">位置和动量的展宽</text></g><g class="mp-cell" data-node="4" tabindex="0" role="button" aria-label="5.3.2 电子波长与衍射环" aria-pressed="false">
+  <rect x="391" y="334" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="513" y="366">5.3.2　 D1 · V17</text>
+  <text class="mp-title" x="513" y="396">电子波长与衍射环</text></g><g class="mp-cell" data-node="5" tabindex="0" role="button" aria-label="5.3.3 波函数的时间演化" aria-pressed="false">
+  <rect x="448" y="174" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="570" y="206">5.3.3　 D2 · V66</text>
+  <text class="mp-title" x="570" y="236">波函数的时间演化</text></g><g class="mp-cell" data-node="6" tabindex="0" role="button" aria-label="5.4.2 试探路径的作用量" aria-pressed="false">
+  <rect x="858" y="14" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="980" y="46">5.4.2　 A4 · V67</text>
+  <text class="mp-title" x="980" y="76">试探路径的作用量</text></g><g class="mp-cell" data-node="7" tabindex="0" role="button" aria-label="5.4.3 各条路径的相位" aria-pressed="false">
+  <rect x="858" y="174" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="980" y="206">5.4.3　 A1 · V22</text>
+  <text class="mp-title" x="980" y="236">各条路径的相位</text></g><g class="mp-label" data-edge="0" data-rel="前提" tabindex="0" role="button" aria-label="5.1.1 引入跃迁振幅 5.2.3" aria-pressed="false">
+  <rect x="299.4" y="34" width="126.19999999999999" height="38" rx="4"/>
+  <text x="362.5" y="59.5">引入跃迁振幅</text></g><g class="mp-label" data-edge="1" data-rel="检验" tabindex="0" role="button" aria-label="5.2.3 交换操作次序 5.2.6" aria-pressed="false">
+  <rect x="91.9" y="114" width="126.19999999999999" height="38" rx="4"/>
+  <text x="155" y="139.5">交换操作次序</text></g><g class="mp-label" data-edge="2" data-rel="推导" tabindex="0" role="button" aria-label="5.2.6 求标准差下界 5.2.7" aria-pressed="false">
+  <rect x="91.9" y="274" width="126.19999999999999" height="38" rx="4"/>
+  <text x="155" y="299.5">求标准差下界</text></g><g class="mp-label" data-edge="3" data-rel="推导" tabindex="0" role="button" aria-label="5.2.6 求平面波动量 5.3.2" aria-pressed="false">
+  <rect x="449.9" y="274" width="126.19999999999999" height="38" rx="4"/>
+  <text x="513" y="299.5">求平面波动量</text></g><g class="mp-label" data-edge="4" data-rel="应用" tabindex="0" role="button" aria-label="5.2.3 叠加定态振幅 5.3.3" aria-pressed="false">
+  <rect x="506.9" y="114" width="126.19999999999999" height="38" rx="4"/>
+  <text x="570" y="139.5">叠加定态振幅</text></g><g class="mp-label" data-edge="5" data-rel="对照" tabindex="0" role="button" aria-label="5.2.3 改对路径求和 5.4.3" aria-pressed="false">
+  <rect x="789.9" y="114" width="126.19999999999999" height="38" rx="4"/>
+  <text x="853" y="139.5">改对路径求和</text></g><g class="mp-label" data-edge="6" data-rel="推导" tabindex="0" role="button" aria-label="5.4.2 把作用量换成相位 5.4.3" aria-pressed="false">
+  <rect x="950.2" y="114" width="163.6" height="38" rx="4"/>
+  <text x="1032" y="139.5">把作用量换成相位</text></g></svg>
+ <div class="mp-list" aria-label="按小目查看本章关系">
+ <label for="mp-pick">选择小目或关系</label>
+ <select id="mp-pick">
+ <option value="all">本章概览</option>
+ <optgroup label="小目"><option value="p0">5.1.1 谱线位置与光子数</option><option value="p1">5.2.3 矩阵乘法与相干叠加</option><option value="p2">5.2.6 位置与动量的次序</option><option value="p3">5.2.7 位置和动量的展宽</option><option value="p4">5.3.2 电子波长与衍射环</option><option value="p5">5.3.3 波函数的时间演化</option><option value="p6">5.4.2 试探路径的作用量</option><option value="p7">5.4.3 各条路径的相位</option></optgroup>
+ <optgroup label="关系"><option value="e0">5.1.1　引入跃迁振幅　5.2.3</option><option value="e1">5.2.3　交换操作次序　5.2.6</option><option value="e2">5.2.6　求标准差下界　5.2.7</option><option value="e3">5.2.6　求平面波动量　5.3.2</option><option value="e4">5.2.3　叠加定态振幅　5.3.3</option><option value="e5">5.2.3　改对路径求和　5.4.3</option><option value="e6">5.4.2　把作用量换成相位　5.4.3</option></optgroup>
+ </select>
+ <nav><button type="button" data-node="0" aria-pressed="false"><b>5.1.1</b><span>谱线位置与光子数</span></button><button type="button" data-node="1" aria-pressed="false"><b>5.2.3</b><span>矩阵乘法与相干叠加</span></button><button type="button" data-node="2" aria-pressed="false"><b>5.2.6</b><span>位置与动量的次序</span></button><button type="button" data-node="3" aria-pressed="false"><b>5.2.7</b><span>位置和动量的展宽</span></button><button type="button" data-node="4" aria-pressed="false"><b>5.3.2</b><span>电子波长与衍射环</span></button><button type="button" data-node="5" aria-pressed="false"><b>5.3.3</b><span>波函数的时间演化</span></button><button type="button" data-node="6" aria-pressed="false"><b>5.4.2</b><span>试探路径的作用量</span></button><button type="button" data-node="7" aria-pressed="false"><b>5.4.3</b><span>各条路径的相位</span></button></nav></div>
+ </div><aside class="mp-read" id="mp-read" aria-live="polite"></aside>
+ </div></div>
+ <footer class="mp-bottom"><button type="button" class="btn plain" id="mp-over">章图概览</button>
+ <div><button type="button" class="btn border" id="mp-back"><svg aria-hidden="true" class="ico i-back" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12h-16m6.4-6.5L4 12l6.9 6.5"/></svg> 上一条</button>
+ <span id="mp-count">0 / 7</span>
+ <button type="button" class="btn main" id="mp-next"><span>顺着关系看</span> <svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></button></div></footer>
+ <script type="application/json" id="mp-data">{"id":5,"ask":"能级差给出谱线位置，怎样从量子态算出探测器记录各种结果的概率？","from":"比较同一上态的两条发射支路，先校正探测效率。要预言光子数之比，还得求出两条支路各自的跃迁概率。","conclude":"同一结果的相干途径要先叠加振幅，再取模平方。用矩阵、波函数或路径求和来算，都要保留相对相位。","edges":[{"a":"5.1.1","b":"5.2.3","how":"为每对初态和末态写下复振幅，用模平方求概率，再问连续两步怎样合成振幅。","kind":"前提","reason":"引入跃迁振幅","i":0,"j":1,"points":[[277,53],[448,53]],"x":362.5,"y":53,"k":1,"width":126.19999999999999},{"a":"5.2.3","b":"5.2.6","how":"矩阵乘积保留了操作顺序，换到连续坐标，交换乘坐标与求导的次序，看结果差多少。","kind":"检验","reason":"交换操作次序","i":1,"j":2,"points":[[570,92],[570,109],[155,109],[155,174]],"x":155,"y":133,"k":0,"width":126.19999999999999},{"a":"5.2.6","b":"5.2.7","how":"结合位置与动量的对易关系和柯西不等式，得到两种标准差乘积的下界 ℏ/2。","kind":"推导","reason":"求标准差下界","i":2,"j":3,"points":[[155,252],[155,334]],"x":155,"y":293,"k":0,"width":126.19999999999999},{"a":"5.2.6","b":"5.3.2","how":"让动量算符作用于平面波，得到波长等于 h 除以动量大小，再用石墨衍射环检验。","kind":"推导","reason":"求平面波动量","i":2,"j":4,"points":[[155,252],[155,269],[513,269],[513,334]],"x":513,"y":293,"k":0,"width":126.19999999999999},{"a":"5.2.3","b":"5.3.3","how":"在同一探测位置，给每个定态的振幅乘上随时间变化的相位因子，叠加后再取模平方。","kind":"应用","reason":"叠加定态振幅","i":1,"j":5,"points":[[570,92],[570,174]],"x":570,"y":133,"k":0,"width":126.19999999999999},{"a":"5.2.3","b":"5.4.3","how":"将传播时间切成许多小段，对各中间时刻的位置逐次积分，把相干求和推广到路径。","kind":"对照","reason":"改对路径求和","i":1,"j":7,"points":[[570,92],[570,109],[916,109],[916,174]],"x":853,"y":133,"k":0,"width":126.19999999999999},{"a":"5.4.2","b":"5.4.3","how":"先算各条路径上的作用量，再除以 ℏ 定出复振幅的方向，比较合成箭头的长度。","kind":"推导","reason":"把作用量换成相位","i":6,"j":7,"points":[[1032,92],[1032,174]],"x":1032,"y":133,"k":0,"width":163.6}],"nodes":[{"id":"5.1.1","caption":"谱线位置与光子数","idea":"同一上态自发发光，若无再吸收且收集和探测效率已校正，两条谱线的光子数比可检验分支概率比。","clip":"v12","lab":"X1","x":155,"y":53,"sec":"5.1","labEntry":"labs/X1.html","labTitle":"翻开四份记录做一次预判","clipTitle":"三份记录能拼成一个理论吗","clipEntry":"videos/v12.html?pause=1","dedicated":true,"stamp":"00:23","question":"topics/5.1.1.html","tag":"从特例走向统一"},{"id":"5.2.3","caption":"矩阵乘法与相干叠加","idea":"若中途没有留下可区分的记录，先沿每条相干途径把两步振幅相乘，再对所有中间态求和。","clip":"v65","lab":"X9","x":570,"y":53,"sec":"5.2","labEntry":"labs/X9.html","labTitle":"两步运算，中途记录会怎样","clipTitle":"中途留下记录，出口会变亮吗","clipEntry":"videos/v65.html?pause=1","dedicated":true,"stamp":"00:12","question":"topics/5.2.3.html","tag":"矩阵的乘积"},{"id":"5.2.6","caption":"位置与动量的次序","idea":"在光滑且快速衰减的波函数上，先乘坐标再求导比先求导再乘坐标多出原函数，故位置与动量不对易。","clip":"v13","lab":"X3","x":155,"y":213,"sec":"5.2","labEntry":"labs/X3.html","labTitle":"交换求导和乘坐标的次序","clipTitle":"换一步次序，为什么多了一项","clipEntry":"videos/v13.html?pause=1","dedicated":true,"stamp":"00:13","question":"topics/5.2.6.html","tag":"正则对易关系"},{"id":"5.2.7","caption":"位置和动量的展宽","idea":"位置标准差减半，动量标准差的下界就加倍，实际动量分布有多宽还取决于波函数的相位。","clip":"v15","lab":"U1","x":155,"y":373,"sec":"5.2","labEntry":"labs/U1.html","labTitle":"给同一位置分布换一个相位","clipTitle":"位置图一样，动量图也一样吗","clipEntry":"videos/v15.html?pause=1","dedicated":true,"stamp":"00:13","question":"topics/5.2.7.html","tag":"位置与动量的不确定性"},{"id":"5.3.2","caption":"电子波长与衍射环","idea":"电子动量越大，德布罗意波长越短，晶面间距和屏距固定时，一级衍射环随之缩小。","clip":"v17","lab":"D1","x":513,"y":373,"sec":"5.3","labEntry":"labs/D1.html","labTitle":"用石墨衍射环量电子波长","clipTitle":"升高电压，两圈往哪儿走","clipEntry":"videos/v17.html?pause=1","dedicated":true,"stamp":"00:16","question":"topics/5.3.2.html","tag":"德布罗意关系"},{"id":"5.3.3","caption":"波函数的时间演化","idea":"单个定态的概率密度不随时间改变，两个不同能量的定态相干叠加后，局部概率密度可随时间振荡。","clip":"v66","lab":"D2","x":570,"y":213,"sec":"5.3","labEntry":"labs/D2.html","labTitle":"势阱里，定态的什么量不动","clipTitle":"势阱里，什么量真的不随时间变","clipEntry":"videos/v66.html?pause=1","dedicated":true,"stamp":"00:09","question":"topics/5.3.3.html","tag":"含时方程"},{"id":"5.4.2","caption":"试探路径的作用量","idea":"固定时空端点，自由粒子先停一半时间再匀速走完，沿这条试探路径的作用量是全程匀速的两倍。","clip":"v67","lab":"A4","x":980,"y":53,"sec":"5.4","labEntry":"labs/A4.html","labTitle":"晚出发，能用更小的作用量赶到吗","clipTitle":"停一半时间，作用量会更小吗","clipEntry":"videos/v67.html?pause=1","dedicated":true,"stamp":"00:10","question":"topics/5.4.2.html","tag":"作用量"},{"id":"5.4.3","caption":"各条路径的相位","idea":"作用量差除以 ℏ 给出相位差，新增路径的振幅若与已有合成振幅反向，叠加后总振幅的模可能更小。","clip":"v22","lab":"A1","x":980,"y":213,"sec":"5.4","labEntry":"labs/A1.html","labTitle":"逐条相加五条路径的振幅","clipTitle":"多加两条路径，合成振幅会变小吗","clipEntry":"videos/v22.html?pause=1","dedicated":true,"stamp":"00:20","question":"topics/5.4.3.html","tag":"路径的相位"}],"title":"理论发展阶段","size":[1140,426],"w":244,"h":78}</script>
+ </dialog></div>
+</main>
+<footer class="site-foot"><div class="limit"><div class="foot-main"><a class="foot-brand" href="../index.html"><svg class="sigil" aria-hidden="true" width="36" height="24.12" viewBox="0 0 60 40" fill="none" stroke-width="2.8" stroke-linecap="round"><path d="M2 20C13 20 12 3 20 3s10 34 20 34 9-17 18-17" stroke="currentColor"/><path d="M2 20c11 0 10 13 18 13S30 7 40 7s9 13 18 13" stroke="#138489"/><circle cx="30" cy="20" r="3.4" fill="currentColor"/></svg> 江老师量子力学</a><div class="foot-links"><a href="../contents.html">完整目录</a><a href="../teacher.html">备课</a><a href="../resources.html">纸本与下载</a><a href="../notebook.html">实验记录</a><a href="../contribute.html">学生共建</a><a href="../feedback.html">教材反馈</a><a href="../about.html">说明与来源</a></div><a href="#top" aria-label="回到页首" class="totop"><svg aria-hidden="true" class="ico i-up" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 15 7-7 7 7"/></svg></a></div><div class="foot-note"><span>学生试作，供课程组讨论</span><span>实验数据为教学示例，文献与手录数据另有标注。</span></div></div></footer>
+<dialog class="finder" id="search-dialog" aria-labelledby="finder-name"><div class="dialog-head"><span class="sr" id="finder-name">站内查找</span>
+ <label><svg aria-hidden="true" class="ico i-search" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input autofocus type="search" id="search-field" maxlength="220" placeholder="试试 4.2、T1、衍射或模量" aria-label="搜索教材、实验、短片和工程案例" autocomplete="off" spellcheck="false"></label>
+ <button type="button" class="icobtn" data-act="dismiss" aria-label="关闭搜索"><svg aria-hidden="true" class="ico i-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+ <div class="find-box"><div id="result-message" class="find-tip" role="status"></div><div id="find-results"></div></div>
+ <div class="find-foot"><span>按节号或名称查找，同一包内即可用</span><a href="../contents.html">完整目录 <svg aria-hidden="true" class="ico i-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div></dialog>
+ <dialog class="drawer" id="course-drawer" aria-labelledby="drawer-name">
+ <div class="dialog-head"><h2 id="drawer-name">江老师量子力学</h2><button type="button" class="icobtn" data-act="dismiss" aria-label="关闭目录"><svg aria-hidden="true" class="ico i-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+ <div class="drawer-scroll"><nav class="drawer-nav" aria-label="课程导航"><a href="../index.html">章节</a><a href="../labs.html">虚拟实验</a><a href="../videos.html">课堂短片</a><a href="../history.html">历史长卷</a><a href="../engineering.html">工程索引</a><a href="../teacher.html">备课</a></nav>
+ <div class="drawer-c"> <a class="drawer-h" href="../chapters/01.html"><b>01</b>牛顿力学<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/1.1.html"><span>1.1</span>牛顿力学</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/02.html"><b>02</b>电动力学<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/2.1.html"><span>2.1</span>电磁波理论</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/03.html"><b>03</b>统计力学<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/3.1.html"><span>3.1</span>玻耳兹曼分布</a><a href="../sections/3.2.html"><span>3.2</span>能量均分定理</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/04.html"><b>04</b>思想萌芽阶段<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/4.1.html"><span>4.1</span>黑体辐射</a><a href="../sections/4.2.html"><span>4.2</span>光电效应</a><a href="../sections/4.3.html"><span>4.3</span>原子模型</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/05.html"><b>05</b>理论发展阶段<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/5.1.html"><span>5.1</span>片段化的量子解释阶段</a><a href="../sections/5.2.html"><span>5.2</span>矩阵力学</a><a href="../sections/5.3.html"><span>5.3</span>波函数</a><a href="../sections/5.4.html"><span>5.4</span>费曼路径积分理论</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/06.html"><b>06</b>理论应用阶段<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/6.1.html"><span>6.1</span>量子力学原子模型</a><a href="../sections/6.2.html"><span>6.2</span>施特恩–格拉赫实验与磁矩</a><a href="../sections/6.3.html"><span>6.3</span>电子双缝干涉</a><a href="../sections/6.4.html"><span>6.4</span>阿哈罗诺夫–玻姆效应</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/07.html"><b>07</b>技术应用阶段<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/7.1.html"><span>7.1</span>第一性原理方法</a><a href="../sections/7.2.html"><span>7.2</span>半导体技术</a><a href="../sections/7.3.html"><span>7.3</span>计算机硬盘</a><a href="../sections/7.4.html"><span>7.4</span>激光</a><a href="../sections/7.5.html"><span>7.5</span>扫描隧穿显微镜（STM）</a><a href="../sections/7.6.html"><span>7.6</span>辐射与健康</a></div>
+ <div class="drawer-links"><a class="textlink" href="../contents.html">全部教材小目<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../scale.html">跨章量级表<svg aria-hidden="true" class="ico i-table" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="16" rx="1"/><path d="M3 9h18M3 14h18M9 9v11"/></svg></a><a class="textlink" href="../boards.html">分步板书<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../data.html">数据对照<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../resources.html">书页与下载<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../classroom.html">课堂讨论<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../showcase.html">试讲路线<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div></div>
+ </dialog><div id="notifier" role="status" aria-live="polite" hidden></div>
+</body></html>

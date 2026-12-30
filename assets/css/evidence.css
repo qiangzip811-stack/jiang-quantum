@@ -1,0 +1,52 @@
+.dossier{padding-bottom:var(--space);--accent:#73502f;--wash:#f0e9da}
+.dossier>header{margin:20px 0 32px}
+.dossier>header h1{font-size:clamp(29px,3.7vw,54px);line-height:1.36;margin-top:7px}
+.dossier>header .lead{max-width:45em;margin:14px 0 0}
+.ev-grid{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(305px,1fr);gap:clamp(36px,5vw,86px);align-items:start}
+.ev-scroll{border-top:2px solid var(--ink)}
+.ev-item{display:flex;align-items:flex-start;gap:clamp(14px,1.5vw,26px);padding:21px 0 23px;border-bottom:1px solid var(--line)}
+.ev-text{flex:1;min-width:0}
+.ev-moves{display:grid;gap:6px}
+.ev-stamp{min-width:76px;max-width:100px;display:grid;color:var(--accent);gap:7px}
+.ev-stamp b{font:650 30px/1.25 var(--title)}
+.ev-stamp span{line-height:1.6;font-size:15px;font-weight:600;max-width:6em}
+.ev-text>p:first-child{font-family:"Noto Serif SC","STZhongsong","SimSun",serif;font-size:clamp(17px,1.35vw,21px);line-height:1.88;margin:0}
+.ev-moves button{border:1px solid var(--line);color:var(--accent);width:43px;height:43px;border-radius:4px;background:var(--surface)}
+.ev-moves button:disabled{opacity:.38}
+.ev-note{margin-top:15px;padding-top:12px;border-top:1px dashed var(--line)}
+.ev-note .ev-line{color:#006461}
+.ev-recheck .ev-line{color:#923610}
+.ev-note p{margin-top:6px;margin-bottom:11px}
+.ev-note p:last-child{margin-bottom:0}
+.ev-note .ext{font-size:15px;color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+.ev-select{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0}
+.ev-select label{display:inline-flex;gap:8px;align-items:center;min-height:43px;padding:6px 14px 6px 11px;border:1px solid #b6c1be;border-radius:4px;background:var(--surface)}
+.ev-select label:has(input:checked){background:var(--wash);color:#6e4424;border-color:var(--accent);font-weight:600}
+.ev-side{border-block:2px solid var(--ink);padding:23px 0}
+.ev-side h2,.ev-more h2{font:650 clamp(22px,2vw,28px)/1.55 var(--title);margin:0 0 9px}
+.ev-side-exercise{margin-bottom:24px}
+.ev-side>label{display:block;margin:0 0 12px}
+.ev-side textarea{display:block;margin-bottom:19px}
+.ev-side .inline-actions{gap:8px 11px}
+#ev-order{margin:12px 0 18px;color:var(--accent);font-weight:600}
+#ev-order:empty,#ev-result:empty{display:none}
+#ev-result{font-weight:600;color:#225255;line-height:1.65;margin:16px 0}
+#ev-reason{margin:16px 0 0}
+#ev-reason h3{font-size:18px}
+#ev-reason p{margin:8px 0 12px}
+#ev-reason .inline-actions{margin-top:14px}
+.ev-disclaimer{font-size:14px;color:var(--muted);margin-top:16px}
+.ev-more{margin-top:26px;border-top:2px solid var(--ink);padding:22px 0}
+.ev-more p{margin:9px 0 20px}
+.ev-more table{width:100%;font-size:16px;line-height:1.5;border-collapse:collapse}
+.ev-more caption{font-weight:600;color:var(--accent);text-align:left;margin-bottom:9px}
+.ev-more th,.ev-more td{padding:8px 6px;text-align:right;border-bottom:1px solid var(--line)}
+.ev-more tr>:first-child{text-align:left}
+.ev-more .ev-reference{background:var(--wash)}
+.ev-more details{border-block:1px solid var(--line);margin-bottom:17px}
+.ev-more details summary{display:flex;align-items:center;justify-content:space-between;padding:12px 0;font-weight:650}
+.ev-tail{margin-top:var(--space)}
+@media(min-width:1001px) and (min-height:780px){.ev-side{position:sticky;top:16px}.ev-side:has(#ev-reason:not([hidden])){position:static}}
+@media(max-width:1000px){.ev-grid{grid-template-columns:minmax(0,1fr);gap:30px}.ev-stamp{min-width:94px}.ev-grid>div{display:contents}.ev-side{grid-row:3}.ev-more{grid-row:4}.ev-scroll{grid-row:1}#ev-order{grid-row:2;margin:0}.ev-more:empty{display:none}}
+@media(max-width:640px){.ev-grid{gap:18px}.ev-item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px}.ev-stamp{display:flex;align-items:center;gap:12px;width:auto;max-width:none}.ev-stamp span{font-size:13px;max-width:none}.ev-stamp b{font-size:23px}.ev-text{grid-column:1/-1;grid-row:2}.ev-moves{grid-column:2;grid-row:1;display:flex}.ev-moves button{height:42px;width:42px}.ev-select{gap:7px}.ev-select label{padding:6px 9px;font-size:15px;gap:5px}.ev-more table{table-layout:fixed;font-size:14px}.ev-more th,.ev-more td{padding:8px 3px}.ev-more tr>:first-child{width:21%}.ev-more tr>:last-child{width:31%}.ev-side h2{font-size:21px}.ev-note .ev-line{font-size:15px}}
+@media print{.ev-moves,.ev-more .inline-actions,.ev-tail,.ev-side .inline-actions,.ev-select{display:none}.ev-grid{display:block}.ev-item,.ev-side,.ev-more{break-inside:avoid}.ev-text>p:first-child{font-size:12pt}.dossier>header h1{font-size:23pt}}

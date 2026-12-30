@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="216" viewBox="0 0 360 216">
+<g id="reference-momentum">
+<circle cx="34" cy="71" r="12.7" fill="#e6b25a" stroke="#142f42" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="29.94" cy="66.81" r="3.17" fill="#fff9e9" stroke="none"/>
+<path d="M43.35 72.8 L43.03 74.03 L42.54 75.22 L41.9 76.32 L41.12 77.33 L40.2 78.23 L39.18 78.99 L38.06 79.61" fill="none" stroke="#3d6577" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M57 71 L86.64 71" fill="none" stroke="#bb492b" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96 71 L84 65.96 L84 76.04 Z" fill="#bb492b" stroke="none"/>
+<path d="M151 71 L156.86 71 M161.11 71 L166.97 71 M171.21 71 L177.07 71 M181.32 71 L187.18 71 M191.42 71 L197.28 71 M201.53 71 L207.39 71 M211.63 71 L217.49 71 M221.74 71 L227.6 71 M231.84 71 L237.7 71 M241.95 71 L247.81 71 M252.05 71 L257.91 71 M262.16 71 L268.02 71 M272.26 71 L278.12 71 M282.37 71 L288.23 71 M292.47 71 L298.33 71 M302.58 71 L308.44 71 M312.68 71 L318.55 71 M322.79 71 L328.65 71 M332.89 71 L338.76 71" fill="none" stroke="#698e9b" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M155 47 L161 49.07 L167 54.94 L173 63.58 L179 73.51 L185 83 L191 90.42 L197 94.48 L203 94.48 L209 90.42 L215 83 L221 73.51 L227 63.58 L233 54.94 L239 49.07 L245 47 L251 49.07 L257 54.94 L263 63.58 L269 73.51 L275 83 L281 90.42 L287 94.48 L293 94.48 L299 90.42 L305 83 L311 73.51 L317 63.58 L323 54.94 L329 49.07 L335 47" fill="none" stroke="#bb492b" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M155 27 L155 43" fill="none" stroke="#3d6577" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M245 27 L245 43" fill="none" stroke="#3d6577" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M162.02 32 L237.98 32" fill="none" stroke="#142f42" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M245 32 L236 28.22 L236 35.78 Z" fill="#142f42" stroke="none"/>
+<path d="M155 32 L164 35.78 L164 28.22 Z" fill="#142f42" stroke="none"/>
+<circle cx="155" cy="47" r="3.7" fill="#bb492b" stroke="none"/>
+<circle cx="245" cy="47" r="3.7" fill="#bb492b" stroke="none"/>
+</g>
+<g id="twice-the-momentum">
+<circle cx="34" cy="151" r="12.7" fill="#e6b25a" stroke="#142f42" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="29.94" cy="146.81" r="3.17" fill="#fff9e9" stroke="none"/>
+<path d="M43.35 152.8 L43.03 154.03 L42.54 155.22 L41.9 156.32 L41.12 157.33 L40.2 158.23 L39.18 158.99 L38.06 159.61" fill="none" stroke="#3d6577" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M57 151 L125.64 151" fill="none" stroke="#097774" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M135 151 L123 145.96 L123 156.04 Z" fill="#097774" stroke="none"/>
+<path d="M151 151 L156.86 151 M161.11 151 L166.97 151 M171.21 151 L177.07 151 M181.32 151 L187.18 151 M191.42 151 L197.28 151 M201.53 151 L207.39 151 M211.63 151 L217.49 151 M221.74 151 L227.6 151 M231.84 151 L237.7 151 M241.95 151 L247.81 151 M252.05 151 L257.91 151 M262.16 151 L268.02 151 M272.26 151 L278.12 151 M282.37 151 L288.23 151 M292.47 151 L298.33 151 M302.58 151 L308.44 151 M312.68 151 L318.55 151 M322.79 151 L328.65 151 M332.89 151 L338.76 151" fill="none" stroke="#698e9b" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M155 127 L158 129.07 L161 134.94 L164 143.58 L167 153.51 L170 163 L173 170.42 L176 174.48 L179 174.48 L182 170.42 L185 163 L188 153.51 L191 143.58 L194 134.94 L197 129.07 L200 127 L203 129.07 L206 134.94 L209 143.58 L212 153.51 L215 163 L218 170.42 L221 174.48 L224 174.48 L227 170.42 L230 163 L233 153.51 L236 143.58 L239 134.94 L242 129.07 L245 127 L248 129.07 L251 134.94 L254 143.58 L257 153.51 L260 163 L263 170.42 L266 174.48 L269 174.48 L272 170.42 L275 163 L278 153.51 L281 143.58 L284 134.94 L287 129.07 L290 127 L293 129.07 L296 134.94 L299 143.58 L302 153.51 L305 163 L308 170.42 L311 174.48 L314 174.48 L317 170.42 L320 163 L323 153.51 L326 143.58 L329 134.94 L332 129.07 L335 127" fill="none" stroke="#097774" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M155 107 L155 123" fill="none" stroke="#3d6577" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200 107 L200 123" fill="none" stroke="#3d6577" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M162.02 112 L192.98 112" fill="none" stroke="#142f42" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200 112 L191 108.22 L191 115.78 Z" fill="#142f42" stroke="none"/>
+<path d="M155 112 L164 115.78 L164 108.22 Z" fill="#142f42" stroke="none"/>
+<circle cx="155" cy="127" r="3.7" fill="#097774" stroke="none"/>
+<circle cx="200" cy="127" r="3.7" fill="#097774" stroke="none"/>
+</g>
+</svg>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN" data-ch="3" data-kind="chapter" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="压强表的指针几乎不动，容器里的分子却一直在运动和碰撞。怎样从单个分子的速度分布，算出这根指针指向哪里？">
+<title>第 3 章 · 统计力学 · 江老师量子力学</title>
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/cards.css">
+<link rel="stylesheet" href="../assets/css/entry.css">
+<link rel="stylesheet" href="../assets/css/connections.css">
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/runtime.js"></script>
+<script defer src="../assets/js/opening-art.js"></script>
+<script defer src="../assets/js/opening.js"></script>
+<script defer src="../assets/js/connections.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">跳到正文</a><header class="site-head" id="top"><div class="limit navline">
+ <a class="brand" href="../index.html" aria-label="江老师量子力学，回到章节首页"><svg class="sigil" aria-hidden="true" width="42" height="28.14" viewBox="0 0 60 40" fill="none" stroke-width="2.8" stroke-linecap="round"><path d="M2 20C13 20 12 3 20 3s10 34 20 34 9-17 18-17" stroke="currentColor"/><path d="M2 20c11 0 10 13 18 13S30 7 40 7s9 13 18 13" stroke="#138489"/><circle cx="30" cy="20" r="3.4" fill="currentColor"/></svg><span>江老师量子力学</span></a>
+ <nav class="main-nav" aria-label="全站导航"><a href="../index.html" aria-current="page">章节</a><a href="../labs.html" >虚拟实验</a><a href="../videos.html" >课堂短片</a><a href="../history.html" >历史长卷</a><a href="../engineering.html" >工程索引</a><a href="../teacher.html" >备课</a></nav>
+ <div class="nav-tools">
+ <button type="button" class="find-open" aria-label="搜索节号、题号或关键词" aria-haspopup="dialog" data-act="search"><svg aria-hidden="true" class="ico i-search" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><span>搜题号或关键词</span><kbd>/</kbd></button>
+ <button type="button" class="nav-browse" data-act="contents" aria-label="打开全书目录" aria-haspopup="dialog"><svg aria-hidden="true" class="ico i-list" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5h13M8 12h13M8 19h13M3 5h.7M3 12h.7M3 19h.7"/></svg><span>目录</span></button>
+ </div></div></header>
+<main id="content" tabindex="-1" class="main ">
+<div class="limit">
+ <div class="chapter-line"><a class="return" href="../index.html"><svg aria-hidden="true" class="ico i-back" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12h-16m6.4-6.5L4 12l6.9 6.5"/></svg> 七章首页</a>
+ <nav aria-label="切换章节"><a href="../chapters/01.html" title="牛顿力学" aria-label="第 1 章 牛顿力学" >01</a><a href="../chapters/02.html" title="电动力学" aria-label="第 2 章 电动力学" >02</a><a href="../chapters/03.html" title="统计力学" aria-label="第 3 章 统计力学" aria-current="page">03</a><a href="../chapters/04.html" title="思想萌芽阶段" aria-label="第 4 章 思想萌芽阶段" >04</a><a href="../chapters/05.html" title="理论发展阶段" aria-label="第 5 章 理论发展阶段" >05</a><a href="../chapters/06.html" title="理论应用阶段" aria-label="第 6 章 理论应用阶段" >06</a><a href="../chapters/07.html" title="技术应用阶段" aria-label="第 7 章 技术应用阶段" >07</a></nav></div>
+ <div class="chapter-intro">
+ <div class="chapter-text"><div class="big-num"><b>03</b><span>温度与压强</span></div>
+ <h1>统计力学</h1><p class="lead">压强表的指针几乎不动，容器里的分子却一直在运动和碰撞。怎样从单个分子的速度分布，算出这根指针指向哪里？</p>
+ <div class="chapter-pick"><a href="../sections/3.1.html"><span>3.1</span>玻耳兹曼分布<svg aria-hidden="true" class="ico i-next" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a><a href="../sections/3.2.html"><span>3.2</span>能量均分定理<svg aria-hidden="true" class="ico i-next" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a></div>
+ </div>
+ <figure class="opener" aria-label="章首互动">
+ <div class="opener-field" data-opening="3">
+ <img class="opening-art" alt="气体热运动" src="../assets/art/c3.webp" decoding="async" >
+ <canvas width="960" height="432" aria-label="同温度下，分子更重就会撞得更用力吗？" id="opening" hidden></canvas>
+ <div id="opening-badge" aria-hidden="true"></div></div>
+ <figcaption class="opening-caption"><div><b>同温度下，分子更重就会撞得更用力吗？</b><div class="opener-buttons" id="opening-control"></div></div>
+ <output id="opening-result" aria-live="polite"></output></figcaption>
+ <div class="opener-follow"><p class="subtle" id="opening-note"></p><a class="textlink" href="../labs.html" id="opener-lab">接着做实验 <svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div>
+ </figure></div>
+ <section aria-labelledby="routes" class="block c-routes">
+ <div class="titleline"><h2 id="routes">本章内容</h2><div class="resource-summary"><span>4 题</span><span>4 个实验</span><span>4 条短片</span></div><div class="title-actions"><button type="button" id="open-map" aria-haspopup="dialog" aria-controls="mp"><svg aria-hidden="true" class="ico i-layers" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 10 5-10 5L2 8zm-10 9 10 5 10-5M2 16l10 5 10-5"/></svg> 本章关系图</button><a class="textlink" href="../teacher.html#ch-3">本章备课<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div></div>
+ <div class="section-list"><article class="chapter-section" id="s3.1">
+    <a class="sec-label" href="../sections/3.1.html"><span class="idtag ">3.1</span><h3>玻耳兹曼分布</h3><svg aria-hidden="true" class="ico i-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+    <div class="section-dek"><p>同样的能量有几种分法</p><div class="resource-summary"><span>2 题</span><span>2 个实验</span><span>2 条短片</span></div></div>
+    <div class="sec-fast">
+    <a href="../labs/G1.html"><svg aria-hidden="true" class="ico i-lab" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg><span>能级抽样</span></a>
+    <a href="../videos/v50.html"><svg aria-hidden="true" class="ico i-movie" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg><span>温度高了一倍，占比还能一样吗</span><small>00:41</small></a>
+    </div>
+    <details class="sec-topics"><summary>2 道题 <svg aria-hidden="true" class="ico i-down" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary><ul class="topic-list"><li class="topic-row">
+ <a href="../topics/3.1.1.html" class="topic-left"><span class="idtag ">3.1.1</span><span><b>两份能量怎样分给四个粒子</b>
+ <small>教材　玻耳兹曼小传　·　重做计数</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/G3.html" class="mini-act" title="进入实验 · 把两份能量分给四个粒子"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>分配记录</a>
+ <a href="../videos/v56.html" class="mini-act" aria-label="播放 V56 · 两份能量有几种分法" title="两份能量有几种分法"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V56</a>
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/3.1.2.html" class="topic-left"><span class="idtag ">3.1.2</span><span><b>能量更高的一层会占多数吗</b>
+ <small>教材　玻耳兹曼分布　·　算占比</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/G1.html?p=3" class="mini-act" title="进入实验 · 温度变了，能级占比也会变吗"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>能级抽样</a>
+ <a href="../videos/v50.html" class="mini-act" aria-label="播放 V50 · 温度高了一倍，占比还能一样吗" title="温度高了一倍，占比还能一样吗"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V50</a>
+ </div>
+ </li></ul></details>
+   </article><article class="chapter-section" id="s3.2">
+    <a class="sec-label" href="../sections/3.2.html"><span class="idtag ">3.2</span><h3>能量均分定理</h3><svg aria-hidden="true" class="ico i-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+    <div class="section-dek"><p>从热运动算到压强表</p><div class="resource-summary"><span>2 题</span><span>2 个实验</span><span>2 条短片</span></div></div>
+    <div class="sec-fast">
+    <a href="../labs/G2.html"><svg aria-hidden="true" class="ico i-lab" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg><span>碰壁与压强</span></a>
+    <a href="../videos/v51.html"><svg aria-hidden="true" class="ico i-movie" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg><span>粒子更重，撞出的压强更大吗</span><small>00:43</small></a>
+    </div>
+    <details class="sec-topics"><summary>2 道题 <svg aria-hidden="true" class="ico i-down" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary><ul class="topic-list"><li class="topic-row">
+ <a href="../topics/3.2.1.html" class="topic-left"><span class="idtag ">3.2.1</span><span><b>重粒子会把压强表顶得更高吗</b>
+ <small>教材　定理内容　·　换气体</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/G2.html" class="mini-act" title="进入实验 · 两箱气体，哪面壁受压更大"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>碰壁与压强</a>
+ <a href="../videos/v51.html" class="mini-act" aria-label="播放 V51 · 粒子更重，撞出的压强更大吗" title="粒子更重，撞出的压强更大吗"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V51</a>
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/3.2.2.html" class="topic-left"><span class="idtag ">3.2.2</span><span><b>对权重求导，怎样得到平均能量</b>
+ <small>教材　定理推导　·　补推导</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/G4.html" class="mini-act" title="进入实验 · 先对总权重求导，再除以什么"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>配分函数求导</a>
+ <a href="../videos/v57.html" class="mini-act" aria-label="播放 V57 · 总权重变十倍，平均能量呢" title="总权重变十倍，平均能量呢"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V57</a>
+ </div>
+ </li></ul></details>
+   </article></div></section>
+ <section class="block"><div class="titleline"><h2>本章实验</h2><div class="title-actions"><a class="textlink" href="../labs.html?ch=3">全部 4 个<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div></div>
+ <div class="labshelf  "><article class="lab-tile"><a href="../labs/G2.html">
+  <div class="lab-still" style="--field:#142a30"><img class="lab" alt="" src="../assets/labs/G2.webp" loading="lazy" decoding="async" width="720" height="420"></div>
+  <div class="lab-des"><span class="tinyline"><span class="idtag ">G2</span><span>粒子统计</span></span>
+  <h3>两箱气体，哪面壁受压更大 <svg aria-hidden="true" class="ico i-arrow" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></h3>
+  <p>同温、同数密度下，单个粒子的质量变为四倍，单位面积每秒收到的冲量也会增加吗？</p></div></a></article><article class="lab-tile"><a href="../labs/G3.html">
+  <div class="lab-still" style="--field:#f5f1e6"><img class="lab" alt="" src="../assets/labs/G3.webp" loading="lazy" decoding="async" width="720" height="420"></div>
+  <div class="lab-des"><span class="tinyline"><span class="idtag ">G3</span><span>枚举与归类</span></span>
+  <h3>把两份能量分给四个粒子 <svg aria-hidden="true" class="ico i-arrow" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></h3>
+  <p>若所有记录等可能，两份能量由一个粒子独得和由两个粒子平分，哪类更常见？</p></div></a></article><article class="lab-tile"><a href="../labs/G1.html">
+  <div class="lab-still" style="--field:#f6f1e9"><img class="lab" alt="" src="../assets/labs/G1.webp" loading="lazy" decoding="async" width="720" height="420"></div>
+  <div class="lab-des"><span class="tinyline"><span class="idtag ">G1</span><span>统计抽样</span></span>
+  <h3>温度变了，能级占比也会变吗 <svg aria-hidden="true" class="ico i-arrow" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></h3>
+  <p>把绝对温度和能级间距都加倍，哪几根理论概率柱会回到原来的高度？</p></div></a></article></div></section>
+ <div class="bridge block"><div><div class="kicker">带到下一章</div><p>气体中的平动能可以连续变化。把同样的均分规则用到腔内所有频率的电磁波上，算出的总能量还能和实验对得上吗？</p></div><a class="btn main" href="../chapters/04.html" >思想萌芽阶段<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div>
+ <nav class="trail block" aria-label="前后章"><a href="../chapters/02.html"><svg aria-hidden="true" class="ico i-back" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12h-16m6.4-6.5L4 12l6.9 6.5"/></svg><span><small>上一章　2</small>电动力学</span></a><a href="../chapters/04.html" class="to-right"><span><small>下一章　4</small>思想萌芽阶段</span><svg aria-hidden="true" class="ico i-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></nav><dialog id="mp" aria-labelledby="mp-name" class="mp">
+ <header class="mp-head"><div><b>第 3 章</b><span>统计力学</span></div>
+ <div><a href="../print/chapters.pdf#page=3" target="_blank" rel="noopener" class="textlink"><svg aria-hidden="true" class="ico i-print" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5m0 9h3V8H3v9h3m0-4h12v8H6z"/></svg><span>纸本章图</span></a>
+ <button class="btn border compact" type="button" data-act="dismiss" aria-label="关闭本章关系图">回到章节 <svg aria-hidden="true" class="ico i-close" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div></header>
+ <div class="mp-scroll">
+ <h2 id="mp-name" tabindex="-1">温度和粒子数密度相同时，重粒子每次撞壁的平均冲量更大，为什么气体压强却相同？</h2>
+ <div class="mp-layout"><div class="mp-canvas">
+ <div class="mp-prompt"><span>点小目看实验，点箭头上的文字看关系。</span><span>4 个小目　3 条关系</span></div>
+ <svg xmlns="http://www.w3.org/2000/svg" class="mp-field" viewBox="0 0 1140 266" role="group" aria-label="统计力学的知识关系。可选择小目和箭头上的关系。">
+ <defs><marker id="mp-arrow" markerWidth="5" markerHeight="6" refX="4.8" refY="3" orient="auto"><path d="M0 0L5 3L0 6Z" fill="#446273"/></marker></defs><g class="mp-wire" data-wire="0"><polyline points="401,53 739,53" marker-end="url(#mp-arrow)"/></g><g class="mp-wire" data-wire="1"><polyline points="861,92 861,174" marker-end="url(#mp-arrow)"/></g><g class="mp-wire" data-wire="2"><polyline points="739,213 401,213" marker-end="url(#mp-arrow)"/></g><g class="mp-cell" data-node="0" tabindex="0" role="button" aria-label="3.1.1 数清能量分法" aria-pressed="false">
+  <rect x="157" y="14" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="279" y="46">3.1.1　 G3 · V56</text>
+  <text class="mp-title" x="279" y="76">数清能量分法</text></g><g class="mp-cell" data-node="1" tabindex="0" role="button" aria-label="3.1.2 从单态到能级" aria-pressed="false">
+  <rect x="739" y="14" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="861" y="46">3.1.2　 G1 · V50</text>
+  <text class="mp-title" x="861" y="76">从单态到能级</text></g><g class="mp-cell" data-node="2" tabindex="0" role="button" aria-label="3.2.2 每个分量的平均动能" aria-pressed="false">
+  <rect x="739" y="174" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="861" y="206">3.2.2　 G4 · V57</text>
+  <text class="mp-title" x="861" y="236">每个分量的平均动能</text></g><g class="mp-cell" data-node="3" tabindex="0" role="button" aria-label="3.2.1 从撞壁冲量到压强" aria-pressed="false">
+  <rect x="157" y="174" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="279" y="206">3.2.1　 G2 · V51</text>
+  <text class="mp-title" x="279" y="236">从撞壁冲量到压强</text></g><g class="mp-label" data-edge="0" data-rel="对照" tabindex="0" role="button" aria-label="3.1.1 改按能量加权 3.1.2" aria-pressed="false">
+  <rect x="506.9" y="34" width="126.19999999999999" height="38" rx="4"/>
+  <text x="570" y="59.5">改按能量加权</text></g><g class="mp-label" data-edge="1" data-rel="推导" tabindex="0" role="button" aria-label="3.1.2 对数求导 3.2.2" aria-pressed="false">
+  <rect x="816.6" y="114" width="88.8" height="38" rx="4"/>
+  <text x="861" y="139.5">对数求导</text></g><g class="mp-label" data-edge="2" data-rel="推导" tabindex="0" role="button" aria-label="3.2.2 按碰撞率求和 3.2.1" aria-pressed="false">
+  <rect x="506.9" y="194" width="126.19999999999999" height="38" rx="4"/>
+  <text x="570" y="219.5">按碰撞率求和</text></g></svg>
+ <div class="mp-list" aria-label="按小目查看本章关系">
+ <label for="mp-pick">选择小目或关系</label>
+ <select id="mp-pick">
+ <option value="all">本章概览</option>
+ <optgroup label="小目"><option value="p0">3.1.1 数清能量分法</option><option value="p1">3.1.2 从单态到能级</option><option value="p2">3.2.2 每个分量的平均动能</option><option value="p3">3.2.1 从撞壁冲量到压强</option></optgroup>
+ <optgroup label="关系"><option value="e0">3.1.1　改按能量加权　3.1.2</option><option value="e1">3.1.2　对数求导　3.2.2</option><option value="e2">3.2.2　按碰撞率求和　3.2.1</option></optgroup>
+ </select>
+ <nav><button type="button" data-node="0" aria-pressed="false"><b>3.1.1</b><span>数清能量分法</span></button><button type="button" data-node="1" aria-pressed="false"><b>3.1.2</b><span>从单态到能级</span></button><button type="button" data-node="2" aria-pressed="false"><b>3.2.2</b><span>每个分量的平均动能</span></button><button type="button" data-node="3" aria-pressed="false"><b>3.2.1</b><span>从撞壁冲量到压强</span></button></nav></div>
+ </div><aside class="mp-read" id="mp-read" aria-live="polite"></aside>
+ </div></div>
+ <footer class="mp-bottom"><button type="button" class="btn plain" id="mp-over">章图概览</button>
+ <div><button type="button" class="btn border" id="mp-back"><svg aria-hidden="true" class="ico i-back" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12h-16m6.4-6.5L4 12l6.9 6.5"/></svg> 上一条</button>
+ <span id="mp-count">0 / 3</span>
+ <button type="button" class="btn main" id="mp-next"><span>顺着关系看</span> <svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></button></div></footer>
+ <script type="application/json" id="mp-data">{"id":3,"ask":"温度和粒子数密度相同时，重粒子每次撞壁的平均冲量更大，为什么气体压强却相同？","from":"用牛顿力学算一次碰撞传给墙的冲量。要预测压强，还得知道各种速度出现的概率。","conclude":"热平衡理想气体的压强为 p = nkT，n 是粒子数密度，T 是绝对温度。热运动的能量若只能分级取值，就要重新求平均。","edges":[{"a":"3.1.1","b":"3.1.2","how":"把固定总能量的计数换成与热库交换能量的情形，先给每个态赋权，再按能级求和。","kind":"对照","reason":"改按能量加权","i":0,"j":1,"points":[[401,53],[739,53]],"x":570,"y":53,"k":1,"width":126.19999999999999},{"a":"3.1.2","b":"3.2.2","how":"把对状态的求和换成对速度的积分，将总权重的对数对 1/(kT) 求导取负，得到平均动能。","kind":"推导","reason":"对数求导","i":1,"j":2,"points":[[861,92],[861,174]],"x":861,"y":133,"k":0,"width":88.8},{"a":"3.2.2","b":"3.2.1","how":"按法向速度分组，用单次冲量乘各组撞壁率，按单位面积求和，再代入均分定理。","kind":"推导","reason":"按碰撞率求和","i":2,"j":3,"points":[[739,213],[401,213]],"x":570,"y":213,"k":-1,"width":126.19999999999999}],"nodes":[{"id":"3.1.1","caption":"数清能量分法","idea":"把两份相同的能量分给四个编号粒子，若十种分法等可能，两粒子各得一份的概率为六成。","clip":"v56","lab":"G3","x":279,"y":53,"sec":"3.1","labEntry":"labs/G3.html","labTitle":"把两份能量分给四个粒子","clipTitle":"两份能量有几种分法","clipEntry":"videos/v56.html?pause=1","dedicated":true,"stamp":"00:09","question":"topics/3.1.1.html","tag":"玻耳兹曼与统计"},{"id":"3.1.2","caption":"从单态到能级","idea":"正温热平衡时，单态权重随能量升高而减小，但同一高能级内的态足够多时，该级占比仍可过半。","clip":"v50","lab":"G1","x":861,"y":53,"sec":"3.1","labEntry":"labs/G1.html?p=3","labTitle":"温度变了，能级占比也会变吗","clipTitle":"温度高了一倍，占比还能一样吗","clipEntry":"videos/v50.html?pause=1","dedicated":true,"stamp":"00:19","question":"topics/3.1.2.html","tag":"能级和简并度"},{"id":"3.2.2","caption":"每个分量的平均动能","idea":"在经典热平衡下，粒子每个独立的平动速度分量贡献平均动能 kT/2，k 是玻耳兹曼常数。","clip":"v57","lab":"G4","x":861,"y":213,"sec":"3.2","labEntry":"labs/G4.html","labTitle":"先对总权重求导，再除以什么","clipTitle":"总权重变十倍，平均能量呢","clipEntry":"videos/v57.html?pause=1","dedicated":true,"stamp":"00:09","question":"topics/3.2.2.html","tag":"从配分函数出发"},{"id":"3.2.1","caption":"从撞壁冲量到压强","idea":"同温、同粒子数密度的理想气体中，粒子质量增至四倍，平均每次撞壁冲量加倍，撞壁率减半。","clip":"v51","lab":"G2","x":279,"y":213,"sec":"3.2","labEntry":"labs/G2.html","labTitle":"两箱气体，哪面壁受压更大","clipTitle":"粒子更重，撞出的压强更大吗","clipEntry":"videos/v51.html?pause=1","dedicated":true,"stamp":"00:19","question":"topics/3.2.1.html","tag":"平动能与压强"}],"title":"统计力学","size":[1140,266],"w":244,"h":78}</script>
+ </dialog></div>
+</main>
+<footer class="site-foot"><div class="limit"><div class="foot-main"><a class="foot-brand" href="../index.html"><svg class="sigil" aria-hidden="true" width="36" height="24.12" viewBox="0 0 60 40" fill="none" stroke-width="2.8" stroke-linecap="round"><path d="M2 20C13 20 12 3 20 3s10 34 20 34 9-17 18-17" stroke="currentColor"/><path d="M2 20c11 0 10 13 18 13S30 7 40 7s9 13 18 13" stroke="#138489"/><circle cx="30" cy="20" r="3.4" fill="currentColor"/></svg> 江老师量子力学</a><div class="foot-links"><a href="../contents.html">完整目录</a><a href="../teacher.html">备课</a><a href="../resources.html">纸本与下载</a><a href="../notebook.html">实验记录</a><a href="../contribute.html">学生共建</a><a href="../feedback.html">教材反馈</a><a href="../about.html">说明与来源</a></div><a href="#top" aria-label="回到页首" class="totop"><svg aria-hidden="true" class="ico i-up" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 15 7-7 7 7"/></svg></a></div><div class="foot-note"><span>学生试作，供课程组讨论</span><span>实验数据为教学示例，文献与手录数据另有标注。</span></div></div></footer>
+<dialog class="finder" id="search-dialog" aria-labelledby="finder-name"><div class="dialog-head"><span class="sr" id="finder-name">站内查找</span>
+ <label><svg aria-hidden="true" class="ico i-search" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input autofocus type="search" id="search-field" maxlength="220" placeholder="试试 4.2、T1、衍射或模量" aria-label="搜索教材、实验、短片和工程案例" autocomplete="off" spellcheck="false"></label>
+ <button type="button" class="icobtn" data-act="dismiss" aria-label="关闭搜索"><svg aria-hidden="true" class="ico i-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+ <div class="find-box"><div id="result-message" class="find-tip" role="status"></div><div id="find-results"></div></div>
+ <div class="find-foot"><span>按节号或名称查找，同一包内即可用</span><a href="../contents.html">完整目录 <svg aria-hidden="true" class="ico i-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div></dialog>
+ <dialog class="drawer" id="course-drawer" aria-labelledby="drawer-name">
+ <div class="dialog-head"><h2 id="drawer-name">江老师量子力学</h2><button type="button" class="icobtn" data-act="dismiss" aria-label="关闭目录"><svg aria-hidden="true" class="ico i-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+ <div class="drawer-scroll"><nav class="drawer-nav" aria-label="课程导航"><a href="../index.html">章节</a><a href="../labs.html">虚拟实验</a><a href="../videos.html">课堂短片</a><a href="../history.html">历史长卷</a><a href="../engineering.html">工程索引</a><a href="../teacher.html">备课</a></nav>
+ <div class="drawer-c"> <a class="drawer-h" href="../chapters/01.html"><b>01</b>牛顿力学<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/1.1.html"><span>1.1</span>牛顿力学</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/02.html"><b>02</b>电动力学<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/2.1.html"><span>2.1</span>电磁波理论</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/03.html"><b>03</b>统计力学<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/3.1.html"><span>3.1</span>玻耳兹曼分布</a><a href="../sections/3.2.html"><span>3.2</span>能量均分定理</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/04.html"><b>04</b>思想萌芽阶段<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/4.1.html"><span>4.1</span>黑体辐射</a><a href="../sections/4.2.html"><span>4.2</span>光电效应</a><a href="../sections/4.3.html"><span>4.3</span>原子模型</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/05.html"><b>05</b>理论发展阶段<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/5.1.html"><span>5.1</span>片段化的量子解释阶段</a><a href="../sections/5.2.html"><span>5.2</span>矩阵力学</a><a href="../sections/5.3.html"><span>5.3</span>波函数</a><a href="../sections/5.4.html"><span>5.4</span>费曼路径积分理论</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/06.html"><b>06</b>理论应用阶段<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/6.1.html"><span>6.1</span>量子力学原子模型</a><a href="../sections/6.2.html"><span>6.2</span>施特恩–格拉赫实验与磁矩</a><a href="../sections/6.3.html"><span>6.3</span>电子双缝干涉</a><a href="../sections/6.4.html"><span>6.4</span>阿哈罗诺夫–玻姆效应</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/07.html"><b>07</b>技术应用阶段<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/7.1.html"><span>7.1</span>第一性原理方法</a><a href="../sections/7.2.html"><span>7.2</span>半导体技术</a><a href="../sections/7.3.html"><span>7.3</span>计算机硬盘</a><a href="../sections/7.4.html"><span>7.4</span>激光</a><a href="../sections/7.5.html"><span>7.5</span>扫描隧穿显微镜（STM）</a><a href="../sections/7.6.html"><span>7.6</span>辐射与健康</a></div>
+ <div class="drawer-links"><a class="textlink" href="../contents.html">全部教材小目<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../scale.html">跨章量级表<svg aria-hidden="true" class="ico i-table" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="16" rx="1"/><path d="M3 9h18M3 14h18M9 9v11"/></svg></a><a class="textlink" href="../boards.html">分步板书<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../data.html">数据对照<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../resources.html">书页与下载<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../classroom.html">课堂讨论<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../showcase.html">试讲路线<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div></div>
+ </dialog><div id="notifier" role="status" aria-live="polite" hidden></div>
+</body></html>

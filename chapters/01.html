@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN" data-ch="1" data-kind="chapter" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="行星绕日，小球滚下斜槽，小车沿直轨减速。给你一段观测记录，能从中找到规律，再据此判断物体怎样受力吗？">
+<title>第 1 章 · 牛顿力学 · 江老师量子力学</title>
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/cards.css">
+<link rel="stylesheet" href="../assets/css/entry.css">
+<link rel="stylesheet" href="../assets/css/connections.css">
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/runtime.js"></script>
+<script defer src="../assets/js/opening-art.js"></script>
+<script defer src="../assets/js/opening.js"></script>
+<script defer src="../assets/js/connections.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">跳到正文</a><header class="site-head" id="top"><div class="limit navline">
+ <a class="brand" href="../index.html" aria-label="江老师量子力学，回到章节首页"><svg class="sigil" aria-hidden="true" width="42" height="28.14" viewBox="0 0 60 40" fill="none" stroke-width="2.8" stroke-linecap="round"><path d="M2 20C13 20 12 3 20 3s10 34 20 34 9-17 18-17" stroke="currentColor"/><path d="M2 20c11 0 10 13 18 13S30 7 40 7s9 13 18 13" stroke="#138489"/><circle cx="30" cy="20" r="3.4" fill="currentColor"/></svg><span>江老师量子力学</span></a>
+ <nav class="main-nav" aria-label="全站导航"><a href="../index.html" aria-current="page">章节</a><a href="../labs.html" >虚拟实验</a><a href="../videos.html" >课堂短片</a><a href="../history.html" >历史长卷</a><a href="../engineering.html" >工程索引</a><a href="../teacher.html" >备课</a></nav>
+ <div class="nav-tools">
+ <button type="button" class="find-open" aria-label="搜索节号、题号或关键词" aria-haspopup="dialog" data-act="search"><svg aria-hidden="true" class="ico i-search" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><span>搜题号或关键词</span><kbd>/</kbd></button>
+ <button type="button" class="nav-browse" data-act="contents" aria-label="打开全书目录" aria-haspopup="dialog"><svg aria-hidden="true" class="ico i-list" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5h13M8 12h13M8 19h13M3 5h.7M3 12h.7M3 19h.7"/></svg><span>目录</span></button>
+ </div></div></header>
+<main id="content" tabindex="-1" class="main ">
+<div class="limit">
+ <div class="chapter-line"><a class="return" href="../index.html"><svg aria-hidden="true" class="ico i-back" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12h-16m6.4-6.5L4 12l6.9 6.5"/></svg> 七章首页</a>
+ <nav aria-label="切换章节"><a href="../chapters/01.html" title="牛顿力学" aria-label="第 1 章 牛顿力学" aria-current="page">01</a><a href="../chapters/02.html" title="电动力学" aria-label="第 2 章 电动力学" >02</a><a href="../chapters/03.html" title="统计力学" aria-label="第 3 章 统计力学" >03</a><a href="../chapters/04.html" title="思想萌芽阶段" aria-label="第 4 章 思想萌芽阶段" >04</a><a href="../chapters/05.html" title="理论发展阶段" aria-label="第 5 章 理论发展阶段" >05</a><a href="../chapters/06.html" title="理论应用阶段" aria-label="第 6 章 理论应用阶段" >06</a><a href="../chapters/07.html" title="技术应用阶段" aria-label="第 7 章 技术应用阶段" >07</a></nav></div>
+ <div class="chapter-intro">
+ <div class="chapter-text"><div class="big-num"><b>01</b><span>轨道与力</span></div>
+ <h1>牛顿力学</h1><p class="lead">行星绕日，小球滚下斜槽，小车沿直轨减速。给你一段观测记录，能从中找到规律，再据此判断物体怎样受力吗？</p>
+ <div class="chapter-pick"><a href="../sections/1.1.html"><span>1.1</span>牛顿力学<svg aria-hidden="true" class="ico i-next" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a></div>
+ </div>
+ <figure class="opener" aria-label="章首互动">
+ <div class="opener-field" data-opening="1">
+ <img class="opening-art" alt="等时轨道" src="../assets/art/c1.webp" decoding="async" >
+ <canvas width="960" height="432" aria-label="绕太阳走相同的时间，哪段路更长？" id="opening" hidden></canvas>
+ <div id="opening-badge" aria-hidden="true"></div></div>
+ <figcaption class="opening-caption"><div><b>绕太阳走相同的时间，哪段路更长？</b><div class="opener-buttons" id="opening-control"></div></div>
+ <output id="opening-result" aria-live="polite"></output></figcaption>
+ <div class="opener-follow"><p class="subtle" id="opening-note"></p><a class="textlink" href="../labs.html" id="opener-lab">接着做实验 <svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div>
+ </figure></div>
+ <section aria-labelledby="routes" class="block c-routes">
+ <div class="titleline"><h2 id="routes">本章内容</h2><div class="resource-summary"><span>5 题</span><span>5 个实验</span><span>3 条短片</span></div><div class="title-actions"><button type="button" id="open-map" aria-haspopup="dialog" aria-controls="mp"><svg aria-hidden="true" class="ico i-layers" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 10 5-10 5L2 8zm-10 9 10 5 10-5M2 16l10 5 10-5"/></svg> 本章关系图</button><a class="textlink" href="../teacher.html#ch-1">本章备课<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div></div>
+ <div class="section-list"><article class="chapter-section" id="s1.1">
+    <a class="sec-label" href="../sections/1.1.html"><span class="idtag ">1.1</span><h3>牛顿力学</h3><svg aria-hidden="true" class="ico i-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+    <div class="section-dek"><p>从轨迹反推受力</p><div class="resource-summary"><span>5 题</span><span>5 个实验</span><span>3 条短片</span></div></div>
+    <div class="sec-fast">
+    <a href="../labs/K1.html"><svg aria-hidden="true" class="ico i-lab" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg><span>等时扫面积</span></a>
+    <a href="../videos/v01.html"><svg aria-hidden="true" class="ico i-movie" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg><span>同样长的时间，哪边扫得多</span><small>00:41</small></a>
+    </div>
+    <details class="sec-topics"><summary>5 道题 <svg aria-hidden="true" class="ico i-down" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></summary><ul class="topic-list"><li class="topic-row">
+ <a href="../topics/1.1.1.html" class="topic-left"><span class="idtag ">1.1.1</span><span><b>近日点的速度有多大</b>
+ <small>教材　开普勒定律　·　读轨迹</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/K1.html" class="mini-act" title="进入实验 · 把两段等时轨迹摊开量"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>等时扫面积</a>
+ <a href="../videos/v01.html" class="mini-act" aria-label="播放 V01 · 同样长的时间，哪边扫得多" title="同样长的时间，哪边扫得多"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V01</a>
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/1.1.2.html" class="topic-left"><span class="idtag ">1.1.2</span><span><b>用一杯水给小球计时</b>
+ <small>教材　伽利略运动实验　·　读数据</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/K2.html" class="mini-act" title="进入实验 · 称一杯水，预测滚珠位置"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>斜槽与水钟</a>
+ <a href="../videos/v02.html" class="mini-act" aria-label="播放 V02 · 用一杯水给滚珠计时" title="用一杯水给滚珠计时"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V02</a>
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/1.1.3.html" class="topic-left"><span class="idtag ">1.1.3</span><span><b>小车速度随时间怎么变</b>
+ <small>教材　牛顿第二定律　·　判方向</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/K3.html" class="mini-act" title="进入实验 · 追踪小车受力后的速度"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>小车换向</a>
+ <a href="../videos/v54.html" class="mini-act" aria-label="播放 V54 · 受力向左，小车什么时候掉头" title="受力向左，小车什么时候掉头"><svg aria-hidden="true" class="ico i-play" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 4 13 8-13 8z" fill="currentColor" stroke-width="1"/></svg>V54</a>
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/1.1.4.html" class="topic-left"><span class="idtag ">1.1.4</span><span><b>卫星升高，周期怎样变</b>
+ <small>教材　从牛顿运动定律到开普勒定律　·　换参照</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/K4.html" class="mini-act" title="进入实验 · 给两颗卫星各计一圈"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>卫星计时</a>
+ 
+ </div>
+ </li><li class="topic-row">
+ <a href="../topics/1.1.5.html" class="topic-left"><span class="idtag ">1.1.5</span><span><b>等面积能锁定引力定律吗</b>
+ <small>教材　牛顿力学的启发　·　找反例</small></span></a>
+ <div class="topic-right">
+ <a href="../labs/K5.html" class="mini-act" title="进入实验 · 比较两种中心力的扫面积"><svg aria-hidden="true" class="ico i-lab" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6m-5 0v6L3 19a1.5 1.5 0 0 0 1.5 2h15a1.5 1.5 0 0 0 1.5-2L14 9V3M7 14c3-1 7 1 10 0"/></svg>辨认中心力</a>
+ 
+ </div>
+ </li></ul></details>
+   </article></div></section>
+ <section class="block"><div class="titleline"><h2>本章实验</h2><div class="title-actions"><a class="textlink" href="../labs.html?ch=1">全部 5 个<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div></div>
+ <div class="labshelf pair "><article class="lab-tile"><a href="../labs/K1.html">
+  <div class="lab-still" style="--field:#101d35"><img class="lab" alt="" src="../assets/labs/K1.webp" loading="lazy" decoding="async" width="720" height="420"></div>
+  <div class="lab-des"><span class="tinyline"><span class="idtag ">K1</span><span>轨道观测</span></span>
+  <h3>把两段等时轨迹摊开量 <svg aria-hidden="true" class="ico i-arrow" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></h3>
+  <p>在近日点附近走过的弧更长，太阳和小行星的连线扫过的面积也更大吗？</p></div></a></article><article class="lab-tile"><a href="../labs/K2.html">
+  <div class="lab-still" style="--field:#f6eedf"><img class="lab" alt="" src="../assets/labs/K2.webp" loading="lazy" decoding="async" width="720" height="420"></div>
+  <div class="lab-des"><span class="tinyline"><span class="idtag ">K2</span><span>历史数据</span></span>
+  <h3>称一杯水，预测滚珠位置 <svg aria-hidden="true" class="ico i-arrow" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></h3>
+  <p>接到 28 g 水时，哪种模型能解释滚珠只滚过了四分之一程？</p></div></a></article></div></section>
+ <div class="bridge block"><div><div class="kicker">带到下一章</div><p>同一条运动规律可能有几种解释。电学和光学各自测出一个速度，结果相近能支持什么判断？</p></div><a class="btn main" href="../chapters/02.html" >电动力学<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div>
+ <nav class="trail block" aria-label="前后章"><span></span><a href="../chapters/02.html" class="to-right"><span><small>下一章　2</small>电动力学</span><svg aria-hidden="true" class="ico i-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></nav><dialog id="mp" aria-labelledby="mp-name" class="mp">
+ <header class="mp-head"><div><b>第 1 章</b><span>牛顿力学</span></div>
+ <div><a href="../print/chapters.pdf#page=1" target="_blank" rel="noopener" class="textlink"><svg aria-hidden="true" class="ico i-print" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3h12v5m0 9h3V8H3v9h3m0-4h12v8H6z"/></svg><span>纸本章图</span></a>
+ <button class="btn border compact" type="button" data-act="dismiss" aria-label="关闭本章关系图">回到章节 <svg aria-hidden="true" class="ico i-close" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div></header>
+ <div class="mp-scroll">
+ <h2 id="mp-name" tabindex="-1">行星与太阳的连线在相等时间内扫过相等面积，能由此认定引力遵循平方反比律吗？</h2>
+ <div class="mp-layout"><div class="mp-canvas">
+ <div class="mp-prompt"><span>点小目看实验，点箭头上的文字看关系。</span><span>5 个小目　4 条关系</span></div>
+ <svg xmlns="http://www.w3.org/2000/svg" class="mp-field" viewBox="0 0 1140 426" role="group" aria-label="牛顿力学的知识关系。可选择小目和箭头上的关系。">
+ <defs><marker id="mp-arrow" markerWidth="5" markerHeight="6" refX="4.8" refY="3" orient="auto"><path d="M0 0L5 3L0 6Z" fill="#446273"/></marker></defs><g class="mp-wire" data-wire="0"><polyline points="310,92 310,174" marker-end="url(#mp-arrow)"/></g><g class="mp-wire" data-wire="1"><polyline points="310,252 310,334" marker-end="url(#mp-arrow)"/></g><g class="mp-wire" data-wire="2"><polyline points="830,252 830,334" marker-end="url(#mp-arrow)"/></g><g class="mp-wire" data-wire="3"><polyline points="432,373 708,373" marker-end="url(#mp-arrow)"/></g><g class="mp-cell" data-node="0" tabindex="0" role="button" aria-label="1.1.1 等时扫过的面积" aria-pressed="false">
+  <rect x="708" y="174" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="830" y="206">1.1.1　 K1 · V01</text>
+  <text class="mp-title" x="830" y="236">等时扫过的面积</text></g><g class="mp-cell" data-node="1" tabindex="0" role="button" aria-label="1.1.2 水钟与斜面" aria-pressed="false">
+  <rect x="188" y="14" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="310" y="46">1.1.2　 K2 · V02</text>
+  <text class="mp-title" x="310" y="76">水钟与斜面</text></g><g class="mp-cell" data-node="2" tabindex="0" role="button" aria-label="1.1.3 合力与速度变化" aria-pressed="false">
+  <rect x="188" y="174" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="310" y="206">1.1.3　 K3 · V54</text>
+  <text class="mp-title" x="310" y="236">合力与速度变化</text></g><g class="mp-cell" data-node="3" tabindex="0" role="button" aria-label="1.1.4 引力与公转周期" aria-pressed="false">
+  <rect x="188" y="334" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="310" y="366">1.1.4　 K4 · V01</text>
+  <text class="mp-title" x="310" y="396">引力与公转周期</text></g><g class="mp-cell" data-node="4" tabindex="0" role="button" aria-label="1.1.5 两种中心力" aria-pressed="false">
+  <rect x="708" y="334" rx="5" width="244" height="78"/>
+  <text class="mp-id" x="830" y="366">1.1.5　 K5 · V01</text>
+  <text class="mp-title" x="830" y="396">两种中心力</text></g><g class="mp-label" data-edge="0" data-rel="前提" tabindex="0" role="button" aria-label="1.1.2 辨认加速度 1.1.3" aria-pressed="false">
+  <rect x="256.25" y="114" width="107.5" height="38" rx="4"/>
+  <text x="310" y="139.5">辨认加速度</text></g><g class="mp-label" data-edge="1" data-rel="推导" tabindex="0" role="button" aria-label="1.1.3 代入引力 1.1.4" aria-pressed="false">
+  <rect x="265.6" y="274" width="88.8" height="38" rx="4"/>
+  <text x="310" y="299.5">代入引力</text></g><g class="mp-label" data-edge="2" data-rel="检验" tabindex="0" role="button" aria-label="1.1.1 改写面积速率 1.1.5" aria-pressed="false">
+  <rect x="766.9" y="274" width="126.19999999999999" height="38" rx="4"/>
+  <text x="830" y="299.5">改写面积速率</text></g><g class="mp-label" data-edge="3" data-rel="对照" tabindex="0" role="button" aria-label="1.1.4 另测周期 1.1.5" aria-pressed="false">
+  <rect x="525.6" y="354" width="88.8" height="38" rx="4"/>
+  <text x="570" y="379.5">另测周期</text></g></svg>
+ <div class="mp-list" aria-label="按小目查看本章关系">
+ <label for="mp-pick">选择小目或关系</label>
+ <select id="mp-pick">
+ <option value="all">本章概览</option>
+ <optgroup label="小目"><option value="p0">1.1.1 等时扫过的面积</option><option value="p1">1.1.2 水钟与斜面</option><option value="p2">1.1.3 合力与速度变化</option><option value="p3">1.1.4 引力与公转周期</option><option value="p4">1.1.5 两种中心力</option></optgroup>
+ <optgroup label="关系"><option value="e0">1.1.2　辨认加速度　1.1.3</option><option value="e1">1.1.3　代入引力　1.1.4</option><option value="e2">1.1.1　改写面积速率　1.1.5</option><option value="e3">1.1.4　另测周期　1.1.5</option></optgroup>
+ </select>
+ <nav><button type="button" data-node="0" aria-pressed="false"><b>1.1.1</b><span>等时扫过的面积</span></button><button type="button" data-node="1" aria-pressed="false"><b>1.1.2</b><span>水钟与斜面</span></button><button type="button" data-node="2" aria-pressed="false"><b>1.1.3</b><span>合力与速度变化</span></button><button type="button" data-node="3" aria-pressed="false"><b>1.1.4</b><span>引力与公转周期</span></button><button type="button" data-node="4" aria-pressed="false"><b>1.1.5</b><span>两种中心力</span></button></nav></div>
+ </div><aside class="mp-read" id="mp-read" aria-live="polite"></aside>
+ </div></div>
+ <footer class="mp-bottom"><button type="button" class="btn plain" id="mp-over">章图概览</button>
+ <div><button type="button" class="btn border" id="mp-back"><svg aria-hidden="true" class="ico i-back" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12h-16m6.4-6.5L4 12l6.9 6.5"/></svg> 上一条</button>
+ <span id="mp-count">0 / 4</span>
+ <button type="button" class="btn main" id="mp-next"><span>顺着关系看</span> <svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></button></div></footer>
+ <script type="application/json" id="mp-data">{"id":1,"ask":"行星与太阳的连线在相等时间内扫过相等面积，能由此认定引力遵循平方反比律吗？","from":"把每个位置和测量时刻配成对。直线上看速度怎样变，椭圆轨道上看日心连线扫过多大面积。","conclude":"在平面轨道上，等面积规律说明合力沿径向。要检验力的大小怎样随距离变化，还可以比较不同半径的圆轨道周期。","edges":[{"a":"1.1.2","b":"1.1.3","how":"从静止出发，路程与时间的平方成正比，提示加速度恒定，再用小车检验加速度与合力的关系。","kind":"前提","reason":"辨认加速度","i":1,"j":2,"points":[[310,92],[310,174]],"x":310,"y":133,"k":0,"width":107.5},{"a":"1.1.3","b":"1.1.4","how":"把反平方引力除以卫星质量，令所得加速度等于圆周运动的向心加速度，解出周期。","kind":"推导","reason":"代入引力","i":2,"j":3,"points":[[310,252],[310,334]],"x":310,"y":293,"k":0,"width":88.8},{"a":"1.1.1","b":"1.1.5","how":"把日心连线的面积速率写成角动量大小除以两倍质量，检查哪些力能保持它不变。","kind":"检验","reason":"改写面积速率","i":0,"j":4,"points":[[830,252],[830,334]],"x":830,"y":293,"k":0,"width":126.19999999999999},{"a":"1.1.4","b":"1.1.5","how":"若改用线性回复力，圆轨道周期与半径无关，测两条不同半径的圆轨道就能区分两种力。","kind":"对照","reason":"另测周期","i":3,"j":4,"points":[[432,373],[708,373]],"x":570,"y":373,"k":1,"width":88.8}],"nodes":[{"id":"1.1.1","caption":"等时扫过的面积","idea":"行星与太阳的连线在相等时间内扫过相等面积，所以近日点和远日点处的日心距与速率的乘积相等。","clip":"v01","lab":"K1","x":830,"y":213,"sec":"1.1","labEntry":"labs/K1.html","labTitle":"把两段等时轨迹摊开量","clipTitle":"同样长的时间，哪边扫得多","clipEntry":"videos/v01.html?pause=1","dedicated":true,"stamp":"00:13","question":"topics/1.1.1.html","tag":"开普勒定律"},{"id":"1.1.2","caption":"水钟与斜面","idea":"水流量恒定时，收水质量与用时成正比，斜面实验中滚珠走完四分之一程只用全程一半的时间。","clip":"v02","lab":"K2","x":310,"y":53,"sec":"1.1","labEntry":"labs/K2.html","labTitle":"称一杯水，预测滚珠位置","clipTitle":"用一杯水给滚珠计时","clipEntry":"videos/v02.html?pause=1","dedicated":true,"stamp":"00:19","question":"topics/1.1.2.html","tag":"伽利略的计时"},{"id":"1.1.3","caption":"合力与速度变化","idea":"质量不变时，合力决定加速度，小车向右运动时受到向左的合力，先减速才可能掉头。","clip":"v54","lab":"K3","x":310,"y":213,"sec":"1.1","labEntry":"labs/K3.html","labTitle":"追踪小车受力后的速度","clipTitle":"受力向左，小车什么时候掉头","clipEntry":"videos/v54.html?pause=1","dedicated":true,"stamp":"00:09","question":"topics/1.1.3.html","tag":"力与加速度"},{"id":"1.1.4","caption":"引力与公转周期","idea":"只受同一行星引力的轻卫星做圆周运动，若半径 r 从行星中心量起，周期 T 满足 T² ∝ r³。","clip":"v01","lab":"K4","x":310,"y":373,"sec":"1.1","labEntry":"labs/K4.html","labTitle":"给两颗卫星各计一圈","clipTitle":"同样长的时间，哪边扫得多","clipEntry":"videos/v01.html?pause=1","dedicated":false,"stamp":"00:13","question":"topics/1.1.4.html","tag":"万有引力与轨道"},{"id":"1.1.5","caption":"两种中心力","idea":"反平方引力和线性回复力对力心的力矩都为零，角动量守恒使两者都满足等面积定律。","clip":"v01","lab":"K5","x":830,"y":373,"sec":"1.1","labEntry":"labs/K5.html","labTitle":"比较两种中心力的扫面积","clipTitle":"同样长的时间，哪边扫得多","clipEntry":"videos/v01.html?pause=1","dedicated":false,"stamp":"00:13","question":"topics/1.1.5.html","tag":"角动量与中心力"}],"title":"牛顿力学","size":[1140,426],"w":244,"h":78}</script>
+ </dialog></div>
+</main>
+<footer class="site-foot"><div class="limit"><div class="foot-main"><a class="foot-brand" href="../index.html"><svg class="sigil" aria-hidden="true" width="36" height="24.12" viewBox="0 0 60 40" fill="none" stroke-width="2.8" stroke-linecap="round"><path d="M2 20C13 20 12 3 20 3s10 34 20 34 9-17 18-17" stroke="currentColor"/><path d="M2 20c11 0 10 13 18 13S30 7 40 7s9 13 18 13" stroke="#138489"/><circle cx="30" cy="20" r="3.4" fill="currentColor"/></svg> 江老师量子力学</a><div class="foot-links"><a href="../contents.html">完整目录</a><a href="../teacher.html">备课</a><a href="../resources.html">纸本与下载</a><a href="../notebook.html">实验记录</a><a href="../contribute.html">学生共建</a><a href="../feedback.html">教材反馈</a><a href="../about.html">说明与来源</a></div><a href="#top" aria-label="回到页首" class="totop"><svg aria-hidden="true" class="ico i-up" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 15 7-7 7 7"/></svg></a></div><div class="foot-note"><span>学生试作，供课程组讨论</span><span>实验数据为教学示例，文献与手录数据另有标注。</span></div></div></footer>
+<dialog class="finder" id="search-dialog" aria-labelledby="finder-name"><div class="dialog-head"><span class="sr" id="finder-name">站内查找</span>
+ <label><svg aria-hidden="true" class="ico i-search" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input autofocus type="search" id="search-field" maxlength="220" placeholder="试试 4.2、T1、衍射或模量" aria-label="搜索教材、实验、短片和工程案例" autocomplete="off" spellcheck="false"></label>
+ <button type="button" class="icobtn" data-act="dismiss" aria-label="关闭搜索"><svg aria-hidden="true" class="ico i-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+ <div class="find-box"><div id="result-message" class="find-tip" role="status"></div><div id="find-results"></div></div>
+ <div class="find-foot"><span>按节号或名称查找，同一包内即可用</span><a href="../contents.html">完整目录 <svg aria-hidden="true" class="ico i-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div></dialog>
+ <dialog class="drawer" id="course-drawer" aria-labelledby="drawer-name">
+ <div class="dialog-head"><h2 id="drawer-name">江老师量子力学</h2><button type="button" class="icobtn" data-act="dismiss" aria-label="关闭目录"><svg aria-hidden="true" class="ico i-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+ <div class="drawer-scroll"><nav class="drawer-nav" aria-label="课程导航"><a href="../index.html">章节</a><a href="../labs.html">虚拟实验</a><a href="../videos.html">课堂短片</a><a href="../history.html">历史长卷</a><a href="../engineering.html">工程索引</a><a href="../teacher.html">备课</a></nav>
+ <div class="drawer-c"> <a class="drawer-h" href="../chapters/01.html"><b>01</b>牛顿力学<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/1.1.html"><span>1.1</span>牛顿力学</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/02.html"><b>02</b>电动力学<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/2.1.html"><span>2.1</span>电磁波理论</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/03.html"><b>03</b>统计力学<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/3.1.html"><span>3.1</span>玻耳兹曼分布</a><a href="../sections/3.2.html"><span>3.2</span>能量均分定理</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/04.html"><b>04</b>思想萌芽阶段<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/4.1.html"><span>4.1</span>黑体辐射</a><a href="../sections/4.2.html"><span>4.2</span>光电效应</a><a href="../sections/4.3.html"><span>4.3</span>原子模型</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/05.html"><b>05</b>理论发展阶段<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/5.1.html"><span>5.1</span>片段化的量子解释阶段</a><a href="../sections/5.2.html"><span>5.2</span>矩阵力学</a><a href="../sections/5.3.html"><span>5.3</span>波函数</a><a href="../sections/5.4.html"><span>5.4</span>费曼路径积分理论</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/06.html"><b>06</b>理论应用阶段<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/6.1.html"><span>6.1</span>量子力学原子模型</a><a href="../sections/6.2.html"><span>6.2</span>施特恩–格拉赫实验与磁矩</a><a href="../sections/6.3.html"><span>6.3</span>电子双缝干涉</a><a href="../sections/6.4.html"><span>6.4</span>阿哈罗诺夫–玻姆效应</a></div><div class="drawer-c"> <a class="drawer-h" href="../chapters/07.html"><b>07</b>技术应用阶段<svg aria-hidden="true" class="ico i-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a>
+ <a href="../sections/7.1.html"><span>7.1</span>第一性原理方法</a><a href="../sections/7.2.html"><span>7.2</span>半导体技术</a><a href="../sections/7.3.html"><span>7.3</span>计算机硬盘</a><a href="../sections/7.4.html"><span>7.4</span>激光</a><a href="../sections/7.5.html"><span>7.5</span>扫描隧穿显微镜（STM）</a><a href="../sections/7.6.html"><span>7.6</span>辐射与健康</a></div>
+ <div class="drawer-links"><a class="textlink" href="../contents.html">全部教材小目<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../scale.html">跨章量级表<svg aria-hidden="true" class="ico i-table" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="16" rx="1"/><path d="M3 9h18M3 14h18M9 9v11"/></svg></a><a class="textlink" href="../boards.html">分步板书<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../data.html">数据对照<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../resources.html">书页与下载<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../classroom.html">课堂讨论<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a><a class="textlink" href="../showcase.html">试讲路线<svg aria-hidden="true" class="ico i-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12h16m-6.4-6.5L20 12l-6.9 6.5"/></svg></a></div></div>
+ </dialog><div id="notifier" role="status" aria-live="polite" hidden></div>
+</body></html>

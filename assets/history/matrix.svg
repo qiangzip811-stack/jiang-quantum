@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="216" viewBox="0 0 360 216">
+<g id="project-then-swap-column">
+<path d="M26 32 L17 32 L17 94 L26 94" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 32 L87 32 L87 94 L78 94" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="37.5" cy="49" r="7" fill="#ffffff" stroke="#698e9b" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="66.5" cy="49" r="9" fill="#097774" stroke="#142f42" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="37.5" cy="77" r="9" fill="#097774" stroke="#142f42" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="66.5" cy="77" r="7" fill="#ffffff" stroke="#698e9b" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M106 57 L118 69" fill="none" stroke="#3d6577" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M106 69 L118 57" fill="none" stroke="#3d6577" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147 32 L138 32 L138 94 L147 94" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M199 32 L208 32 L208 94 L199 94" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="158.5" cy="49" r="9" fill="#d37b2f" stroke="#142f42" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="187.5" cy="49" r="7" fill="#ffffff" stroke="#698e9b" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="158.5" cy="77" r="7" fill="#ffffff" stroke="#698e9b" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="187.5" cy="77" r="7" fill="#ffffff" stroke="#698e9b" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M224 58.5 L244 58.5" fill="none" stroke="#3d6577" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M224 67.5 L244 67.5" fill="none" stroke="#3d6577" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M278 32 L269 32 L269 94 L278 94" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330 32 L339 32 L339 94 L330 94" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="289.5" cy="49" r="7" fill="#ffffff" stroke="#698e9b" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="318.5" cy="49" r="7" fill="#ffffff" stroke="#698e9b" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="289.5" cy="77" r="9" fill="#665587" stroke="#142f42" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="318.5" cy="77" r="7" fill="#ffffff" stroke="#698e9b" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="289.5" cy="77" r="12.4" fill="none" stroke="#665587" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="swap-then-project-column">
+<path d="M26 122 L17 122 L17 184 L26 184" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 122 L87 122 L87 184 L78 184" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="37.5" cy="139" r="9" fill="#d37b2f" stroke="#142f42" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="66.5" cy="139" r="7" fill="#ffffff" stroke="#698e9b" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="37.5" cy="167" r="7" fill="#ffffff" stroke="#698e9b" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="66.5" cy="167" r="7" fill="#ffffff" stroke="#698e9b" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M106 147 L118 159" fill="none" stroke="#3d6577" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M106 159 L118 147" fill="none" stroke="#3d6577" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M147 122 L138 122 L138 184 L147 184" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M199 122 L208 122 L208 184 L199 184" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="158.5" cy="139" r="7" fill="#ffffff" stroke="#698e9b" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="187.5" cy="139" r="9" fill="#097774" stroke="#142f42" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="158.5" cy="167" r="9" fill="#097774" stroke="#142f42" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="187.5" cy="167" r="7" fill="#ffffff" stroke="#698e9b" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M224 148.5 L244 148.5" fill="none" stroke="#3d6577" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M224 157.5 L244 157.5" fill="none" stroke="#3d6577" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M278 122 L269 122 L269 184 L278 184" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330 122 L339 122 L339 184 L330 184" fill="none" stroke="#142f42" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="289.5" cy="139" r="7" fill="#ffffff" stroke="#698e9b" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="318.5" cy="139" r="9" fill="#665587" stroke="#142f42" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="289.5" cy="167" r="7" fill="#ffffff" stroke="#698e9b" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="318.5" cy="167" r="7" fill="#ffffff" stroke="#698e9b" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="318.5" cy="139" r="12.4" fill="none" stroke="#665587" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>
